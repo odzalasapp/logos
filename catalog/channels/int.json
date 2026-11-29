@@ -16,6 +16,11 @@
             "providerId": "arte",
             "kind": "PROVIDER",
             "internalProviderId": "arte"
+          },
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "arte"
           }
         ],
         "variant": {
@@ -339,6 +344,11 @@
             "geoCountries": [
               "FR"
             ]
+          },
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "france-24"
           }
         ],
         "variant": {
@@ -695,6 +705,11 @@
             "providerId": "direct",
             "kind": "HLS",
             "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/variant.m3u8"
+          },
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "tv5-monde"
           }
         ],
         "guideProviderId": "telerama",

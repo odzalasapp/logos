@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "files": [
     {
       "path": "providers.json",
@@ -11,7 +11,7 @@
     },
     {
       "path": "channels/fr.json",
-      "sha256": "49ece365ddbd8a336c73ad152eca737458396726526cc7bd647c4edb05913076"
+      "sha256": "10dec31c9af79ccea41c0c6f02d3ca2e53ade07e556e93b42d9f5fb062e5c848"
     },
     {
       "path": "channels/be.json",
@@ -47,7 +47,7 @@
     },
     {
       "path": "channels/int.json",
-      "sha256": "ff317db180127fbcd84377e74611924a74b7f75c60a4ae4d4deb175d2349e8f5"
+      "sha256": "ea02c1e04a8ed18312d55f28bed1fad179c0848e241baa83aa471f4ff87e6852"
     },
     {
       "path": "channels/radio-fr.json",

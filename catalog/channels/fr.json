@@ -1771,6 +1771,11 @@
             "providerId": "dailymotion",
             "kind": "PROVIDER",
             "internalProviderId": "x17qw0a"
+          },
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "france-inter"
           }
         ]
       }
@@ -2725,6 +2730,150 @@
     {
       "number": "79",
       "ref": "int.gong"
+    },
+    {
+      "number": "80",
+      "channel": {
+        "id": "fr.francetv-sport",
+        "displayName": "France TV Sport",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/francetvsport.png",
+        "genres": [
+          "SPORTS"
+        ],
+        "appLinkText": "France TV",
+        "appLinkUrl": "https://www.france.tv",
+        "streams": [
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "sport"
+          }
+        ]
+      }
+    },
+    {
+      "number": "81",
+      "channel": {
+        "id": "fr.francetv-docs",
+        "displayName": "France TV Docs",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/francetvdocs.png",
+        "genres": [
+          "EDUCATION"
+        ],
+        "appLinkText": "France TV",
+        "appLinkUrl": "https://www.france.tv",
+        "streams": [
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "documentaire"
+          }
+        ]
+      }
+    },
+    {
+      "number": "82",
+      "channel": {
+        "id": "fr.francetv-series",
+        "displayName": "France TV Séries",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/francetvseries.png",
+        "genres": [
+          "DRAMA"
+        ],
+        "appLinkText": "France TV",
+        "appLinkUrl": "https://www.france.tv",
+        "streams": [
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "serie"
+          }
+        ]
+      }
+    },
+    {
+      "number": "83",
+      "channel": {
+        "id": "fr.la-chaine-des-maternelles",
+        "displayName": "La chaîne des Maternelles",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/lachainedesmaternelles.png",
+        "genres": [
+          "FAMILY_KIDS"
+        ],
+        "appLinkText": "France TV",
+        "appLinkUrl": "https://www.france.tv",
+        "streams": [
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "la-chaine-des-maternelles"
+          }
+        ]
+      }
+    },
+    {
+      "number": "84",
+      "channel": {
+        "id": "fr.ina",
+        "displayName": "INA",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/ina.png",
+        "genres": [
+          "ARTS"
+        ],
+        "appLinkText": "France TV",
+        "appLinkUrl": "https://www.france.tv",
+        "streams": [
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "ina"
+          }
+        ]
+      }
+    },
+    {
+      "number": "85",
+      "channel": {
+        "id": "fr.mieux",
+        "displayName": "Mieux",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/mieux.png",
+        "genres": [
+          "LIFE_STYLE"
+        ],
+        "appLinkText": "France TV",
+        "appLinkUrl": "https://www.france.tv",
+        "streams": [
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "mieux"
+          }
+        ]
+      }
     }
   ]
 }

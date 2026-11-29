@@ -1,0 +1,76 @@
+[
+  {
+    "id": "fr",
+    "name": "France",
+    "countryCode": "FR",
+    "order": 0
+  },
+  {
+    "id": "be",
+    "name": "Belgique",
+    "countryCode": "BE",
+    "order": 1
+  },
+  {
+    "id": "ch",
+    "name": "Suisse",
+    "countryCode": "CH",
+    "order": 2
+  },
+  {
+    "id": "es",
+    "name": "Espagne",
+    "countryCode": "ES",
+    "order": 3
+  },
+  {
+    "id": "sn",
+    "name": "Sénégal",
+    "countryCode": "SN",
+    "order": 4
+  },
+  {
+    "id": "ci",
+    "name": "Côte d'Ivoire",
+    "countryCode": "CI",
+    "order": 5
+  },
+  {
+    "id": "ng",
+    "name": "Nigeria",
+    "countryCode": "NG",
+    "order": 6
+  },
+  {
+    "id": "tr",
+    "name": "Turquie",
+    "countryCode": "TR",
+    "order": 7
+  },
+  {
+    "id": "us",
+    "name": "États-Unis",
+    "countryCode": "US",
+    "order": 8
+  },
+  {
+    "id": "int",
+    "name": "International",
+    "countryCode": null,
+    "order": 9
+  },
+  {
+    "id": "radio-fr",
+    "name": "Radios France",
+    "countryCode": "FR",
+    "serviceType": "AUDIO",
+    "order": 10
+  },
+  {
+    "id": "radio-int",
+    "name": "Radios internationales",
+    "countryCode": null,
+    "serviceType": "AUDIO",
+    "order": 11
+  }
+]

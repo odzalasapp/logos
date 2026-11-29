@@ -1,0 +1,247 @@
+{
+  "lineup": "tr",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "tr.beyaz",
+        "displayName": "Beyaz TV",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/beyaz.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://beyaztv.daioncdn.net/beyaztv/beyaztv.m3u8?app=fcd5c66b-da9d-44ba-a410-4f34805c397d&ce=3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "tr.trt1",
+        "displayName": "TRT 1",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/trt1.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "tr.trtavaz",
+        "displayName": "TRT Avaz",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/trtavaz.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "channel": {
+        "id": "tr.trtbelgesel",
+        "displayName": "TRT Belgesel",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/trtbelgesel.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
+            "geoMode": "ALLOW",
+            "geoCountries": [
+              "TR"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "channel": {
+        "id": "tr.trtcocuk",
+        "displayName": "TRT Çocuk",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/trtcocuk.png",
+        "genres": [
+          "FAMILY_KIDS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "channel": {
+        "id": "tr.trtdiyanetcocuk",
+        "displayName": "TRT Diyanet Çocuk",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/trtdiyanetcocuk.png",
+        "genres": [
+          "FAMILY_KIDS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "channel": {
+        "id": "tr.trthaber",
+        "displayName": "TRT Haber",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/trthaber.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "channel": {
+        "id": "tr.trtmuzik",
+        "displayName": "TRT Müzik",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/trtmuzik.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "channel": {
+        "id": "tr.trtturk",
+        "displayName": "TRT TÜRK",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/trtturk.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "channel": {
+        "id": "tr.trtkurdi",
+        "displayName": "TRT Kurdî",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/trtkurdi.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "channel": {
+        "id": "tr.trtarabi",
+        "displayName": "TRT Arabi",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/trtarabi.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8"
+          }
+        ],
+        "languages": [
+          "ar"
+        ],
+        "genres": [
+          "NEWS"
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "channel": {
+        "id": "tr.trtworld",
+        "displayName": "TRT World",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/trtworld.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "12173"
+          }
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "channel": {
+        "id": "tr.trteba",
+        "displayName": "TRT Eba",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/trteba.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv-e-okul01.medya.trt.com.tr/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "channel": {
+        "id": "tr.ulke",
+        "displayName": "Ulke TV",
+        "originCountry": "TR",
+        "logoPath": "channels/tr/ulke.png",
+        "browsable": false,
+        "searchable": false,
+        "streams": []
+      }
+    }
+  ]
+}

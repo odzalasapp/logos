@@ -1,0 +1,478 @@
+{
+  "lineup": "radio-int",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "int.radio-rfimonde",
+        "displayName": "RFI Monde",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/int/rfi.png",
+        "coverPath": "radios/int/rfi-cover.png",
+        "brandColor": "#E2001A",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://rfimonde64k.ice.infomaniak.ch/rfimonde-64.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "int.radio-rfiafrique",
+        "displayName": "RFI Afrique",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/int/rfi.png",
+        "coverPath": "radios/int/rfi-cover.png",
+        "brandColor": "#E2001A",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://rfiafrique64k.ice.infomaniak.ch/rfiafrique-64.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "sn.radio-rts-rsi",
+        "displayName": "RTS RSI",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/rsi.png",
+        "coverPath": "radios/sn/rsi-cover.png",
+        "brandColor": "#48C000",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://10gb1.acangroup.org:8000/rsi"
+          }
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "channel": {
+        "id": "sn.radio-rts-chaine-nationale",
+        "displayName": "RTS Chaîne nationale",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/chaine-nationale.png",
+        "coverPath": "radios/sn/chaine-nationale-cover.png",
+        "brandColor": "#D80800",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://10gb1.acangroup.org:8000/chainenationale"
+          }
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "channel": {
+        "id": "sn.radio-rts-kaolack-fm",
+        "displayName": "RTS Kaolack FM",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/kaolack-fm.png",
+        "coverPath": "radios/sn/kaolack-fm-cover.png",
+        "brandColor": "#00A880",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/2fkd4h0ts1duv.m4a"
+          }
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "channel": {
+        "id": "sn.radio-rts-radio-ziguinchor",
+        "displayName": "RTS Ziguinchor",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/radio-ziguinchor.png",
+        "coverPath": "radios/sn/radio-ziguinchor-cover.png",
+        "brandColor": "#6000E8",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/ua9aunfqt1duv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "channel": {
+        "id": "sn.radio-rts-dakar-fm",
+        "displayName": "RTS Dakar FM",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/dakar-fm.png",
+        "coverPath": "radios/sn/dakar-fm-cover.png",
+        "brandColor": "#E80070",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/sd5dvakss1duv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "channel": {
+        "id": "sn.radio-rts-radio-matam",
+        "displayName": "RTS Matam",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/radio-matam.png",
+        "coverPath": "radios/sn/radio-matam-cover.png",
+        "brandColor": "#0010A8",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/kxud8vhqt1duv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "channel": {
+        "id": "sn.radio-rts-touba-mbacke-fm",
+        "displayName": "RTS Touba Mbacké FM",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/touba-mbacke-fm.png",
+        "coverPath": "radios/sn/touba-mbacke-fm-cover.png",
+        "brandColor": "#007050",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/0zrxvents1duv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "channel": {
+        "id": "sn.radio-rts-fatick-fm",
+        "displayName": "RTS Fatick FM",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/fatick-fm.png",
+        "coverPath": "radios/sn/fatick-fm-cover.png",
+        "brandColor": "#0838B8",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/sc8bpmqts1duv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "channel": {
+        "id": "sn.radio-rts-thies-fm-rts",
+        "displayName": "RTS Thiès FM",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/thies-fm-rts.png",
+        "coverPath": "radios/sn/thies-fm-rts-cover.png",
+        "brandColor": "#B03800",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/q52916rss1duv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "channel": {
+        "id": "sn.radio-rts-radio-saint-louis",
+        "displayName": "RTS Saint-Louis",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/radio-saint-louis.png",
+        "coverPath": "radios/sn/radio-saint-louis-cover.png",
+        "brandColor": "#901030",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/8bztxg2ts1duv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "channel": {
+        "id": "sn.radio-rts-kolda-fm",
+        "displayName": "RTS Kolda FM",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/kolda-fm.png",
+        "coverPath": "radios/sn/kolda-fm-cover.png",
+        "brandColor": "#006878",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/23h43y9pt1duv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "channel": {
+        "id": "sn.radio-rts-sedhiou-fm",
+        "displayName": "RTS Sédhiou FM",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/sedhiou-fm.png",
+        "coverPath": "radios/sn/sedhiou-fm-cover.png",
+        "brandColor": "#6000E8",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/0y9k4sprt1duv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "channel": {
+        "id": "sn.radio-rts-diourbel-fm",
+        "displayName": "RTS Diourbel FM",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/diourbel-fm.png",
+        "coverPath": "radios/sn/diourbel-fm-cover.png",
+        "brandColor": "#6000E0",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/4g1b35sts1duv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "channel": {
+        "id": "sn.radio-rts-radio-kaffrine",
+        "displayName": "RTS Kaffrine",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/radio-kaffrine.png",
+        "coverPath": "radios/sn/radio-kaffrine-cover.png",
+        "brandColor": "#5800E0",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/toqxfoiwbopvv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "channel": {
+        "id": "sn.radio-rts-kedougou-fm",
+        "displayName": "RTS Kédougou FM",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/kedougou-fm.png",
+        "coverPath": "radios/sn/kedougou-fm-cover.png",
+        "brandColor": "#804070",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/1gc2vya6th4vv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "18",
+      "channel": {
+        "id": "sn.radio-rts-louga-fm",
+        "displayName": "RTS Louga FM",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/sn/louga-fm.png",
+        "coverPath": "radios/sn/louga-fm-cover.png",
+        "brandColor": "#6000F0",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://stream.zeno.fm/q7n9pxets1duv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "19",
+      "channel": {
+        "id": "cm.radio-crtv-postenational",
+        "displayName": "CRTV Poste national",
+        "originCountry": "CM",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/cm/postenational.png",
+        "coverPath": "radios/cm/postenational-cover.png",
+        "brandColor": "#2B2929",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://10gb1.acangroup.org:8000/postenational"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "lineup": "ch",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "ch.alpenwelle",
+        "displayName": "alpen-welle",
+        "originCountry": "CH",
+        "logoPath": "channels/ch/awpluslogo.png",
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "alpenwelle"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "ch.canal9",
+        "displayName": "CANAL9",
+        "originCountry": "CH",
+        "logoPath": "channels/ch/canal9.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://livehd.vedge.infomaniak.com/livecast/ik:livehd/manifest.m3u8",
+            "geoMode": "ALLOW",
+            "geoCountries": [
+              "CH"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "ch.dieneuezeit",
+        "displayName": "Die Neue Zeit",
+        "originCountry": "CH",
+        "logoPath": "channels/ch/dieneuezeit.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "channel": {
+        "id": "ch.carac1",
+        "displayName": "CARAC1",
+        "originCountry": "CH",
+        "logoPath": "channels/ch/carac1.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://rougetv.vedge.infomaniak.com/livecast/ik:rougetv/manifest.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://edge13.vedge.infomaniak.com/livecast/ik:event/manifest.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "channel": {
+        "id": "ch.carac2",
+        "displayName": "CARAC2",
+        "originCountry": "CH",
+        "logoPath": "channels/ch/carac2.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://onefmmd.vedge.infomaniak.com/livecast/ik:onefmmd/manifest.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://onefmhd.vedge.infomaniak.com/livecast/ik:onefmhd/manifest.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "channel": {
+        "id": "ch.carac3",
+        "displayName": "CARAC3",
+        "originCountry": "CH",
+        "logoPath": "channels/ch/carac3.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://lfmmd.vedge.infomaniak.com/livecast/ik:lfmmd/manifest.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://lfmhd.vedge.infomaniak.com/livecast/lfmhd/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "channel": {
+        "id": "ch.carac4",
+        "displayName": "CARAC4",
+        "originCountry": "CH",
+        "logoPath": "channels/ch/carac4.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://edge15.vedge.infomaniak.com/livecast/ik:compack_media_1/manifest.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://edge17.vedge.infomaniak.com/livecast/ik:compack_media_1/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "channel": {
+        "id": "ch.canalalpha",
+        "displayName": "CANALALPHA",
+        "originCountry": "CH",
+        "logoPath": "channels/ch/canalalpha.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "channel": {
+        "id": "ch.latele",
+        "displayName": "LA TÉLÉ",
+        "originCountry": "CH",
+        "logoPath": "channels/ch/latele.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://latele2.vedge.infomaniak.com/livecast/ik:latele2/manifest.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

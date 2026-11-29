@@ -1,0 +1,159 @@
+{
+  "lineup": "sn",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "sn.rts1",
+        "displayName": "RTS 1",
+        "originCountry": "SN",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/sn/rts1.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "acan",
+            "kind": "PROVIDER",
+            "internalProviderId": "26"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "sn.tfm",
+        "displayName": "TFM",
+        "originCountry": "SN",
+        "logoPath": "channels/others/ic_tfm.png",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "user:telefutursmedias:x7wcr45"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "55837"
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "sn.rts2",
+        "displayName": "RTS 2",
+        "originCountry": "SN",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/sn/rts2.png",
+        "genres": [
+          "SPORTS"
+        ],
+        "streams": [
+          {
+            "providerId": "acan",
+            "kind": "PROVIDER",
+            "internalProviderId": "32"
+          }
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "channel": {
+        "id": "sn.rts3",
+        "displayName": "RTS 3",
+        "originCountry": "SN",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/sn/rts3.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "acan",
+            "kind": "PROVIDER",
+            "internalProviderId": "42"
+          }
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "channel": {
+        "id": "sn.rts4",
+        "displayName": "RTS 4",
+        "originCountry": "SN",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/sn/rts4.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "acan",
+            "kind": "PROVIDER",
+            "internalProviderId": "51"
+          }
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "channel": {
+        "id": "sn.rts5",
+        "displayName": "RTS 5",
+        "originCountry": "SN",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/sn/rts5.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "acan",
+            "kind": "PROVIDER",
+            "internalProviderId": "52"
+          }
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "channel": {
+        "id": "sn.sentv",
+        "displayName": "Sen TV",
+        "originCountry": "SN",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/others/ic_sentv.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "acan",
+            "kind": "PROVIDER",
+            "internalProviderId": "2"
+          }
+        ]
+      }
+    }
+  ]
+}

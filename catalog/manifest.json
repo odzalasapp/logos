@@ -1,0 +1,61 @@
+{
+  "version": 19,
+  "files": [
+    {
+      "path": "providers.json",
+      "sha256": "5855752293bdcd9820a7f35965a780194465f9728cee2c48b2c1330ef361b748"
+    },
+    {
+      "path": "lineups.json",
+      "sha256": "f1c7d97120a96aa3684d2f7e26c2513961bbd778a66591d8e0baebebe1457c86"
+    },
+    {
+      "path": "channels/fr.json",
+      "sha256": "49ece365ddbd8a336c73ad152eca737458396726526cc7bd647c4edb05913076"
+    },
+    {
+      "path": "channels/be.json",
+      "sha256": "cf94a0b2e14f1db78bb80d3d7cd24e9892c3d4817f5a312d9d6f336c712e741d"
+    },
+    {
+      "path": "channels/ch.json",
+      "sha256": "3ba786487438151a2fc24fe9507eedd651922fc2c01e36c90884fd4c41896bc4"
+    },
+    {
+      "path": "channels/es.json",
+      "sha256": "23ce2431daa3c03d062f20a4128089951045893adadc52d71cf8820e2c2f70df"
+    },
+    {
+      "path": "channels/sn.json",
+      "sha256": "f4fc0e9efab5c296524f01cc0528790867c5c714fc98c2e46525daf6f3f279e3"
+    },
+    {
+      "path": "channels/ci.json",
+      "sha256": "dc3347026c91a949892b8881089c118125939c218885a05a24c0ad8f7002f786"
+    },
+    {
+      "path": "channels/ng.json",
+      "sha256": "66f2ac52d380274756de771808694fa846494615a909c0c3c46f441ce3c2a4cf"
+    },
+    {
+      "path": "channels/tr.json",
+      "sha256": "a0ec654910606645f819d073a5d81ecbf73e5a70e37b9c7bc431d888b6b98d5c"
+    },
+    {
+      "path": "channels/us.json",
+      "sha256": "56aaeea5da5fd52bce1fe7d4991642b56f3bca5ce3b90b8453cc59d242655c51"
+    },
+    {
+      "path": "channels/int.json",
+      "sha256": "ff317db180127fbcd84377e74611924a74b7f75c60a4ae4d4deb175d2349e8f5"
+    },
+    {
+      "path": "channels/radio-fr.json",
+      "sha256": "5fd34d0a51004f2f9f3582c8af5da87616857a5a5f0d96a240a081b455368a15"
+    },
+    {
+      "path": "channels/radio-int.json",
+      "sha256": "272cc3fe52d5a83e235423150abbc276e49f7c4d6dd91d7aa916f8bb490cb262"
+    }
+  ]
+}

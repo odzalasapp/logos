@@ -1,0 +1,27 @@
+{
+  "lineup": "es",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "es.kanaldude",
+        "displayName": "Kanaldude",
+        "originCountry": "ES",
+        "logoPath": "channels/es/kanaldude.png",
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "kanaldude"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "443197"
+          }
+        ]
+      }
+    }
+  ]
+}

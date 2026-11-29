@@ -1,0 +1,1918 @@
+{
+  "lineup": "radio-fr",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "fr.radio-franceinter",
+        "displayName": "France Inter",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/franceinter.png",
+        "coverPath": "radios/fr/franceinter-cover.png",
+        "brandColor": "#E20134",
+        "genres": [
+          "NEWS",
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/franceinter-hifi.aac"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "fr.radio-franceinfo",
+        "displayName": "franceinfo",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/franceinfo.png",
+        "coverPath": "radios/fr/franceinfo-cover.png",
+        "brandColor": "#FFC300",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/franceinfo-hifi.aac"
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "fr.radio-franceculture",
+        "displayName": "France Culture",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/franceculture.png",
+        "coverPath": "radios/fr/franceculture-cover.png",
+        "brandColor": "#762B84",
+        "genres": [
+          "EDUCATION",
+          "ARTS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/franceculture-hifi.aac"
+          }
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "channel": {
+        "id": "fr.radio-francemusique",
+        "displayName": "France Musique",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francemusique.png",
+        "coverPath": "radios/fr/francemusique-cover.png",
+        "brandColor": "#A90042",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/francemusique-hifi.aac"
+          }
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "channel": {
+        "id": "fr.radio-fip",
+        "displayName": "FIP",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/fip.png",
+        "coverPath": "radios/fr/fip-cover.png",
+        "brandColor": "#E2007A",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fip-hifi.aac"
+          }
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "channel": {
+        "id": "fr.radio-mouv",
+        "displayName": "Mouv'",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/mouv.png",
+        "coverPath": "radios/fr/mouv-cover.png",
+        "brandColor": "#00FB8E",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/mouv-hifi.aac"
+          }
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "channel": {
+        "id": "fr.radio-rtl",
+        "displayName": "RTL",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/rtl.png",
+        "coverPath": "radios/fr/rtl-cover.png",
+        "brandColor": "#EB1C27",
+        "genres": [
+          "NEWS",
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64"
+          }
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "channel": {
+        "id": "fr.radio-europe1",
+        "displayName": "Europe 1",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/europe1.png",
+        "coverPath": "radios/fr/europe1-cover.png",
+        "brandColor": "#185DA4",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://europe1.lmn.fm/europe1.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "channel": {
+        "id": "fr.radio-rmc",
+        "displayName": "RMC",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/rmc.png",
+        "coverPath": "radios/fr/rmc-cover.png",
+        "brandColor": "#E4000B",
+        "genres": [
+          "NEWS",
+          "SPORTS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://audio.bfmtv.com/rmcradio_128.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "channel": {
+        "id": "fr.radio-bfmbusiness",
+        "displayName": "BFM Business",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/bfmbusiness.png",
+        "coverPath": "radios/fr/bfmbusiness-cover.png",
+        "brandColor": "#0A2C5A",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://audio.bfmtv.com/bfmbusiness_128.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "channel": {
+        "id": "fr.radio-sudradio",
+        "displayName": "Sud Radio",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/sudradio.png",
+        "coverPath": "radios/fr/sudradio-cover.png",
+        "brandColor": "#E30613",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://ice.creacast.com/sudradio_aac"
+          }
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "channel": {
+        "id": "fr.radio-funradio",
+        "displayName": "Fun Radio",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/funradio.png",
+        "coverPath": "radios/fr/funradio-cover.png",
+        "brandColor": "#E6007E",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.funradio.fr/fun-1-44-128"
+          }
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "channel": {
+        "id": "fr.radio-rtl2",
+        "displayName": "RTL2",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/rtl2.png",
+        "coverPath": "radios/fr/rtl2-cover.png",
+        "brandColor": "#DF002C",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.rtl2.fr/rtl2-1-44-128"
+          }
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "channel": {
+        "id": "fr.radio-skyrock",
+        "displayName": "Skyrock",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/skyrock.png",
+        "coverPath": "radios/fr/skyrock-cover.png",
+        "brandColor": "#EE1638",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.skyrock.net/s/natio_mp3_128k"
+          }
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "channel": {
+        "id": "fr.radio-cheriefm",
+        "displayName": "Chérie FM",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/cheriefm.png",
+        "coverPath": "radios/fr/cheriefm-cover.png",
+        "brandColor": "#E62730",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://cdnradio.streamakaci.com/cheriefm1.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "channel": {
+        "id": "fr.radio-nostalgie",
+        "displayName": "Nostalgie",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/nostalgie.png",
+        "coverPath": "radios/fr/nostalgie-cover.png",
+        "brandColor": "#234093",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://streaming.nrjaudio.fm/ouwgwqsk6j4d"
+          }
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "channel": {
+        "id": "fr.radio-rfm",
+        "displayName": "RFM",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/rfm.png",
+        "coverPath": "radios/fr/rfm-cover.png",
+        "brandColor": "#22419A",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://rfm.lmn.fm/rfm.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "18",
+      "channel": {
+        "id": "fr.radio-europe2",
+        "displayName": "Europe 2",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/europe2.png",
+        "coverPath": "radios/fr/europe2-cover.png",
+        "brandColor": "#1E1E1E",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://europe2.lmn.fm/europe2.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "19",
+      "channel": {
+        "id": "fr.radio-mradio",
+        "displayName": "M Radio",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/mradio.png",
+        "coverPath": "radios/fr/mradio-cover.png",
+        "brandColor": "#D40D27",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://mfm.ice.infomaniak.ch/mfm-128.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "20",
+      "channel": {
+        "id": "fr.radio-latina",
+        "displayName": "Latina",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/latina.png",
+        "coverPath": "radios/fr/latina-cover.png",
+        "brandColor": "#E30613",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://start-latina.ice.infomaniak.ch/start-latina-high.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "21",
+      "channel": {
+        "id": "fr.radio-ouifm",
+        "displayName": "OUI FM",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/ouifm.png",
+        "coverPath": "radios/fr/ouifm-cover.png",
+        "brandColor": "#E83641",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://ouifm.ice.infomaniak.ch/ouifm-high.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "22",
+      "channel": {
+        "id": "fr.radio-nova",
+        "displayName": "Radio Nova",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/nova.png",
+        "coverPath": "radios/fr/nova-cover.png",
+        "brandColor": "#000000",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://novazz.ice.infomaniak.ch/novazz-128.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "23",
+      "channel": {
+        "id": "fr.radio-radioclassique",
+        "displayName": "Radio Classique",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/radioclassique.png",
+        "coverPath": "radios/fr/radioclassique-cover.png",
+        "brandColor": "#BB0C20",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "24",
+      "channel": {
+        "id": "fr.radio-tsfjazz",
+        "displayName": "TSF Jazz",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/tsfjazz.png",
+        "coverPath": "radios/fr/tsfjazz-cover.png",
+        "brandColor": "#111111",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "25",
+      "channel": {
+        "id": "fr.radio-jazzradio",
+        "displayName": "Jazz Radio",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/jazzradio.png",
+        "coverPath": "radios/fr/jazzradio-cover.png",
+        "brandColor": "#000000",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://jazzradio.ice.infomaniak.ch/jazzradio-high.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "26",
+      "channel": {
+        "id": "fr.radio-radiomeuh",
+        "displayName": "Radio Meuh",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/radiomeuh.png",
+        "coverPath": "radios/fr/radiomeuh-cover.png",
+        "brandColor": "#5DBB63",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "27",
+      "channel": {
+        "id": "fr.radio-courtoisie",
+        "displayName": "Radio Courtoisie",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/courtoisie.png",
+        "coverPath": "radios/fr/courtoisie-cover.png",
+        "brandColor": "#0A2BB5",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://ice.creacast.com/radio-courtoisie"
+          }
+        ]
+      }
+    },
+    {
+      "number": "28",
+      "channel": {
+        "id": "fr.radio-ici-1071",
+        "displayName": "ici Paris",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fb1071-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-IDF",
+          "label": "Paris"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-alsace",
+        "displayName": "ici Alsace",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbalsace-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-GES",
+          "label": "Alsace"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-armorique",
+        "displayName": "ici Armorique",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbarmorique-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-BRE",
+          "label": "Armorique"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-auxerre",
+        "displayName": "ici Auxerre",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbauxerre-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-BFC",
+          "label": "Auxerre"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-azur",
+        "displayName": "ici Azur",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbazur-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-PAC",
+          "label": "Azur"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-bearn",
+        "displayName": "ici Béarn Bigorre",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbbearn-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-NAQ",
+          "label": "Béarn Bigorre"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-belfort",
+        "displayName": "ici Belfort-Montbéliard",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbbelfort-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-BFC",
+          "label": "Belfort-Montbéliard"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-berry",
+        "displayName": "ici Berry",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbberry-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-CVL",
+          "label": "Berry"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-besancon",
+        "displayName": "ici Besançon",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbbesancon-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-BFC",
+          "label": "Besançon"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-bourgogne",
+        "displayName": "ici Bourgogne",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbbourgogne-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-BFC",
+          "label": "Bourgogne"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-breizizel",
+        "displayName": "ici Breizh Izel",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbbreizizel-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-BRE",
+          "label": "Breizh Izel"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-champagne",
+        "displayName": "ici Champagne-Ardenne",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbchampagne-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-GES",
+          "label": "Champagne-Ardenne"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-cotentin",
+        "displayName": "ici Cotentin",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbcotentin-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-NOR",
+          "label": "Cotentin"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-creuse",
+        "displayName": "ici Creuse",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbcreuse-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-NAQ",
+          "label": "Creuse"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-dromeardeche",
+        "displayName": "ici Drôme Ardèche",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbdromeardeche-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-ARA",
+          "label": "Drôme Ardèche"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-elsass",
+        "displayName": "ici Elsass",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbelsass-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-GES",
+          "label": "Elsass"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-gardlozere",
+        "displayName": "ici Gard Lozère",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbgardlozere-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-OCC",
+          "label": "Gard Lozère"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-gascogne",
+        "displayName": "ici Gascogne",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbgascogne-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-NAQ",
+          "label": "Gascogne"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-gironde",
+        "displayName": "ici Gironde",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbgironde-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-NAQ",
+          "label": "Gironde"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-hautenormandie",
+        "displayName": "ici Normandie (Rouen)",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbhautenormandie-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-NOR",
+          "label": "Normandie (Rouen)"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-herault",
+        "displayName": "ici Hérault",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbherault-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-OCC",
+          "label": "Hérault"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-isere",
+        "displayName": "ici Isère",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbisere-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-ARA",
+          "label": "Isère"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-larochelle",
+        "displayName": "ici La Rochelle",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fblarochelle-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-NAQ",
+          "label": "La Rochelle"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-limousin",
+        "displayName": "ici Limousin",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fblimousin-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-NAQ",
+          "label": "Limousin"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-loireocean",
+        "displayName": "ici Loire Océan",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbloireocean-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-PDL",
+          "label": "Loire Océan"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-lorrainenord",
+        "displayName": "ici Lorraine Nord",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fblorrainenord-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-GES",
+          "label": "Lorraine Nord"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-maine",
+        "displayName": "ici Maine",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbmaine-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-PDL",
+          "label": "Maine"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-mayenne",
+        "displayName": "ici Mayenne",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbmayenne-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-PDL",
+          "label": "Mayenne"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-nord",
+        "displayName": "ici Nord",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbnord-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-HDF",
+          "label": "Nord"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-bassenormandie",
+        "displayName": "ici Normandie (Caen)",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbbassenormandie-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-NOR",
+          "label": "Normandie (Caen)"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-orleans",
+        "displayName": "ici Orléans",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fborleans-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-CVL",
+          "label": "Orléans"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-paysbasque",
+        "displayName": "ici Pays Basque",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbpaysbasque-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-NAQ",
+          "label": "Pays Basque"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-paysdauvergne",
+        "displayName": "ici Pays d'Auvergne",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbpaysdauvergne-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-ARA",
+          "label": "Pays d'Auvergne"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-paysdesavoie",
+        "displayName": "ici Pays de Savoie",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbpaysdesavoie-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-ARA",
+          "label": "Pays de Savoie"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-perigord",
+        "displayName": "ici Périgord",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbperigord-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-NAQ",
+          "label": "Périgord"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-picardie",
+        "displayName": "ici Picardie",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbpicardie-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-HDF",
+          "label": "Picardie"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-provence",
+        "displayName": "ici Provence",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbprovence-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-PAC",
+          "label": "Provence"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-roussillon",
+        "displayName": "ici Roussillon",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbroussillon-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-OCC",
+          "label": "Roussillon"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-sudlorraine",
+        "displayName": "ici Sud Lorraine",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbsudlorraine-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-GES",
+          "label": "Sud Lorraine"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-toulouse",
+        "displayName": "ici Toulouse",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbtoulouse-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-OCC",
+          "label": "Toulouse"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-touraine",
+        "displayName": "ici Touraine",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbtouraine-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-CVL",
+          "label": "Touraine"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "fr.radio-ici-vaucluse",
+        "displayName": "ici Vaucluse",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/fr/francebleu.png",
+        "coverPath": "radios/fr/francebleu-cover.png",
+        "brandColor": "#A5C1F6",
+        "genres": [
+          "NEWS",
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://icecast.radiofrance.fr/fbvaucluse-midfi.mp3"
+          }
+        ],
+        "variant": {
+          "group": "fr.radio-ici",
+          "kind": "REGION",
+          "code": "FR-PAC",
+          "label": "Vaucluse"
+        }
+      }
+    }
+  ]
+}

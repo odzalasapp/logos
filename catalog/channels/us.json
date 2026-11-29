@@ -1,0 +1,100 @@
+{
+  "lineup": "us",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "us.cbsnews",
+        "displayName": "CBS News",
+        "originCountry": "US",
+        "logoPath": "channels/us/cbsnews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "cbsnews"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "us.tbd",
+        "displayName": "TBD",
+        "originCountry": "US",
+        "logoPath": "channels/us/tbd.png",
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "tbd"
+          }
+        ],
+        "browsable": false,
+        "searchable": false
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "us.abcnews",
+        "displayName": "ABC News",
+        "originCountry": "US",
+        "logoPath": "channels/us/abcnews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "browsable": false,
+        "searchable": false,
+        "streams": []
+      }
+    },
+    {
+      "number": "4",
+      "channel": {
+        "id": "us.pbskids",
+        "displayName": "PBS Kids",
+        "originCountry": "US",
+        "logoPath": "channels/us/pbskids.png",
+        "genres": [
+          "FAMILY_KIDS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "ref": "int.nbcnewsnow"
+    },
+    {
+      "number": "6",
+      "ref": "int.bloomberg"
+    },
+    {
+      "number": "7",
+      "ref": "int.bloomberg-originals"
+    },
+    {
+      "number": "8",
+      "ref": "int.newsmax"
+    },
+    {
+      "number": "9",
+      "ref": "int.cheddarnews"
+    },
+    {
+      "number": "10",
+      "ref": "int.daystar"
+    }
+  ]
+}

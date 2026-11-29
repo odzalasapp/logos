@@ -1,0 +1,115 @@
+{
+  "lineup": "ng",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "ng.ntaintl",
+        "displayName": "NTA International",
+        "originCountry": "NG",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/nta.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "acan",
+            "kind": "PROVIDER",
+            "internalProviderId": "50027"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "ng.ntanews24",
+        "displayName": "NTA News 24",
+        "originCountry": "NG",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/nta.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "acan",
+            "kind": "PROVIDER",
+            "internalProviderId": "50022"
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "ng.nta2",
+        "displayName": "NTA 2 Lagos",
+        "originCountry": "NG",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/nta.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "acan",
+            "kind": "PROVIDER",
+            "internalProviderId": "50023"
+          }
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "channel": {
+        "id": "ng.ntahausa",
+        "displayName": "NTA Hausa",
+        "originCountry": "NG",
+        "languages": [
+          "ha"
+        ],
+        "logoPath": "channels/wo/nta.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "acan",
+            "kind": "PROVIDER",
+            "internalProviderId": "50025"
+          }
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "channel": {
+        "id": "ng.ntaparliament",
+        "displayName": "NTA Parliament",
+        "originCountry": "NG",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/nta.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "acan",
+            "kind": "PROVIDER",
+            "internalProviderId": "50026"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "lineup": "be",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "be.rtl-tvi",
+        "displayName": "RTL-TVI",
+        "originCountry": "BE",
+        "logoPath": "channels/be/rtltvi.png",
+        "guideProviderId": "telerama",
+        "guideChannelCode": "168",
+        "streams": [
+          {
+            "providerId": "rtlplay",
+            "kind": "PROVIDER",
+            "internalProviderId": "tvi",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "be:C168.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "be.plug-rtl",
+        "displayName": "PLUG RTL",
+        "originCountry": "BE",
+        "logoPath": "channels/be/plugrtl.png",
+        "streams": [
+          {
+            "providerId": "rtlplay",
+            "kind": "PROVIDER",
+            "internalProviderId": "plug",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "be.club-rtl",
+        "displayName": "CLUB RTL",
+        "originCountry": "BE",
+        "logoPath": "channels/be/clubrtl.png",
+        "guideProviderId": "telerama",
+        "guideChannelCode": "50",
+        "streams": [
+          {
+            "providerId": "rtlplay",
+            "kind": "PROVIDER",
+            "internalProviderId": "club",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "be:C50.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "channel": {
+        "id": "be.laune",
+        "displayName": "La Une",
+        "originCountry": "BE",
+        "logoPath": "channels/be/laune.png",
+        "guideProviderId": "telerama",
+        "guideChannelCode": "164",
+        "streams": [
+          {
+            "providerId": "rtbf",
+            "kind": "PROVIDER",
+            "internalProviderId": "laune",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "be:C164.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "channel": {
+        "id": "be.tipiktv",
+        "displayName": "Tipik",
+        "originCountry": "BE",
+        "logoPath": "channels/be/tipik.png",
+        "guideProviderId": "telerama",
+        "guideChannelCode": "187",
+        "streams": [
+          {
+            "providerId": "rtbf",
+            "kind": "PROVIDER",
+            "internalProviderId": "tipik",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "be:C187.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "channel": {
+        "id": "be.latrois",
+        "displayName": "La Trois",
+        "originCountry": "BE",
+        "logoPath": "channels/be/latrois.png",
+        "guideProviderId": "telerama",
+        "guideChannelCode": "892",
+        "streams": [
+          {
+            "providerId": "rtbf",
+            "kind": "PROVIDER",
+            "internalProviderId": "latrois",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "be:C892.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "channel": {
+        "id": "be.atv",
+        "displayName": "ATV (Antwerpen)",
+        "originCountry": "BE",
+        "logoPath": "channels/be/atv.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.zendzend.com/cmaf/29375_107244/master.m3u8?HLS_version=ts"
+          }
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "channel": {
+        "id": "be.robtv",
+        "displayName": "ROB-tv (Oost-Brabant)",
+        "originCountry": "BE",
+        "logoPath": "channels/be/robtv.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.zendzend.com/cmaf/29375_395477/master.m3u8?HLS_version=ts"
+          }
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "channel": {
+        "id": "be.tvl",
+        "displayName": "TVL (Limburg)",
+        "originCountry": "BE",
+        "logoPath": "channels/be/tvl.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.zendzend.com/cmaf/29375_395474/master.m3u8?HLS_version=ts"
+          }
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "channel": {
+        "id": "be.tvoost",
+        "displayName": "TV Oost (Oost-Vlaanderen)",
+        "originCountry": "BE",
+        "logoPath": "channels/be/tvoost.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.zendzend.com/cmaf/29375_399410/master.m3u8?HLS_version=ts"
+          }
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "channel": {
+        "id": "be.matele",
+        "displayName": "MATELE",
+        "originCountry": "BE",
+        "logoPath": "channels/be/matele.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.matele.be/hls/live.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "channel": {
+        "id": "be.notele",
+        "displayName": "notélé",
+        "originCountry": "BE",
+        "logoPath": "channels/be/notele.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://streaming01.divercom.be/notele_live/_definst_/direct.stream/playlist.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

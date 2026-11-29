@@ -1,0 +1,115 @@
+{
+  "lineup": "ci",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "ci.rti1",
+        "displayName": "RTI 1",
+        "originCountry": "CI",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/ci/rti1.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "kaltura",
+            "kind": "PROVIDER",
+            "internalProviderId": "rti:rti1"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "rtiplay",
+            "channelCode": "rti1"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "ci.rti2",
+        "displayName": "RTI 2",
+        "originCountry": "CI",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/ci/rti2.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "kaltura",
+            "kind": "PROVIDER",
+            "internalProviderId": "rti:rti2"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "rtiplay",
+            "channelCode": "rti2"
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "ci.la3",
+        "displayName": "La 3",
+        "originCountry": "CI",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/ci/la3.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "kaltura",
+            "kind": "PROVIDER",
+            "internalProviderId": "rti:la3",
+            "geoMode": "ALLOW",
+            "geoCountries": [
+              "CI"
+            ]
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "rtiplay",
+            "channelCode": "la3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "channel": {
+        "id": "ci.nci",
+        "displayName": "NCI",
+        "originCountry": "CI",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/ci/nci.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "kaltura",
+            "kind": "PROVIDER",
+            "internalProviderId": "nci"
+          }
+        ]
+      }
+    }
+  ]
+}

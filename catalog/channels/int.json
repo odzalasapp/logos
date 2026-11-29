@@ -1,0 +1,1881 @@
+{
+  "lineup": "int",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "int.arte",
+        "displayName": "Arte",
+        "languages": [
+          "fr",
+          "de"
+        ],
+        "logoPath": "channels/wo/arte.png",
+        "streams": [
+          {
+            "providerId": "arte",
+            "kind": "PROVIDER",
+            "internalProviderId": "arte"
+          }
+        ],
+        "variant": {
+          "group": "int.arte",
+          "kind": "LANGUAGE",
+          "code": "fr",
+          "label": "Français"
+        },
+        "guideProviderId": "telerama",
+        "guideChannelCode": "111",
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C111.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "channel": {
+        "id": "int.arte-de",
+        "displayName": "Arte (Deutsch)",
+        "languages": [
+          "de"
+        ],
+        "logoPath": "channels/wo/arte.png",
+        "genres": [
+          "ARTS",
+          "EDUCATION"
+        ],
+        "streams": [
+          {
+            "providerId": "arte",
+            "kind": "PROVIDER",
+            "internalProviderId": "de"
+          }
+        ],
+        "variant": {
+          "group": "int.arte",
+          "kind": "LANGUAGE",
+          "code": "de",
+          "label": "Deutsch"
+        }
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "int.euronews",
+        "displayName": "Euronews",
+        "logoPath": "channels/wo/euronews.png",
+        "streams": [
+          {
+            "providerId": "euronews",
+            "kind": "PROVIDER",
+            "internalProviderId": "fr"
+          }
+        ],
+        "variant": {
+          "group": "int.euronews",
+          "kind": "LANGUAGE",
+          "code": "fr",
+          "label": "Français"
+        },
+        "guideProviderId": "telerama",
+        "guideChannelCode": "140",
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C140.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "channel": {
+        "id": "int.euronews-en",
+        "displayName": "Euronews (English)",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/euronews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "euronews",
+            "kind": "PROVIDER",
+            "internalProviderId": "en"
+          }
+        ],
+        "variant": {
+          "group": "int.euronews",
+          "kind": "LANGUAGE",
+          "code": "en",
+          "label": "English"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.euronews-es",
+        "displayName": "Euronews (Español)",
+        "languages": [
+          "es"
+        ],
+        "logoPath": "channels/wo/euronews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "euronews",
+            "kind": "PROVIDER",
+            "internalProviderId": "es"
+          }
+        ],
+        "variant": {
+          "group": "int.euronews",
+          "kind": "LANGUAGE",
+          "code": "es",
+          "label": "Español"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.euronews-de",
+        "displayName": "Euronews (Deutsch)",
+        "languages": [
+          "de"
+        ],
+        "logoPath": "channels/wo/euronews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "euronews",
+            "kind": "PROVIDER",
+            "internalProviderId": "de"
+          }
+        ],
+        "variant": {
+          "group": "int.euronews",
+          "kind": "LANGUAGE",
+          "code": "de",
+          "label": "Deutsch"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.euronews-it",
+        "displayName": "Euronews (Italiano)",
+        "languages": [
+          "it"
+        ],
+        "logoPath": "channels/wo/euronews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "euronews",
+            "kind": "PROVIDER",
+            "internalProviderId": "it"
+          }
+        ],
+        "variant": {
+          "group": "int.euronews",
+          "kind": "LANGUAGE",
+          "code": "it",
+          "label": "Italiano"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.euronews-ru",
+        "displayName": "Euronews (Русский)",
+        "languages": [
+          "ru"
+        ],
+        "logoPath": "channels/wo/euronews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "euronews",
+            "kind": "PROVIDER",
+            "internalProviderId": "ru"
+          }
+        ],
+        "variant": {
+          "group": "int.euronews",
+          "kind": "LANGUAGE",
+          "code": "ru",
+          "label": "Русский"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.euronews-el",
+        "displayName": "Euronews (Ελληνικά)",
+        "languages": [
+          "el"
+        ],
+        "logoPath": "channels/wo/euronews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "euronews",
+            "kind": "PROVIDER",
+            "internalProviderId": "gr"
+          }
+        ],
+        "variant": {
+          "group": "int.euronews",
+          "kind": "LANGUAGE",
+          "code": "el",
+          "label": "Ελληνικά"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.euronews-hu",
+        "displayName": "Euronews (Magyar)",
+        "languages": [
+          "hu"
+        ],
+        "logoPath": "channels/wo/euronews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "euronews",
+            "kind": "PROVIDER",
+            "internalProviderId": "hu"
+          }
+        ],
+        "variant": {
+          "group": "int.euronews",
+          "kind": "LANGUAGE",
+          "code": "hu",
+          "label": "Magyar"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.euronews-pt",
+        "displayName": "Euronews (Português)",
+        "languages": [
+          "pt"
+        ],
+        "logoPath": "channels/wo/euronews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "euronews",
+            "kind": "PROVIDER",
+            "internalProviderId": "pt"
+          }
+        ],
+        "variant": {
+          "group": "int.euronews",
+          "kind": "LANGUAGE",
+          "code": "pt",
+          "label": "Português"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.euronews-pl",
+        "displayName": "Euronews (Polski)",
+        "languages": [
+          "pl"
+        ],
+        "logoPath": "channels/wo/euronews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "euronews",
+            "kind": "PROVIDER",
+            "internalProviderId": "pl"
+          }
+        ],
+        "variant": {
+          "group": "int.euronews",
+          "kind": "LANGUAGE",
+          "code": "pl",
+          "label": "Polski"
+        }
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "int.france24",
+        "displayName": "France 24",
+        "logoPath": "channels/wo/france24.png",
+        "streams": [
+          {
+            "providerId": "france24",
+            "kind": "PROVIDER",
+            "internalProviderId": "FR",
+            "geoMode": "BLOCK",
+            "geoCountries": [
+              "FR"
+            ]
+          }
+        ],
+        "variant": {
+          "group": "int.france24",
+          "kind": "LANGUAGE",
+          "code": "fr",
+          "label": "Français"
+        },
+        "guideProviderId": "telerama",
+        "guideChannelCode": "529",
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C529.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "channel": {
+        "id": "int.france24-en",
+        "displayName": "France 24 (English)",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/france24.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "france24",
+            "kind": "PROVIDER",
+            "internalProviderId": "EN"
+          }
+        ],
+        "variant": {
+          "group": "int.france24",
+          "kind": "LANGUAGE",
+          "code": "en",
+          "label": "English"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.france24-es",
+        "displayName": "France 24 (Español)",
+        "languages": [
+          "es"
+        ],
+        "logoPath": "channels/wo/france24.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "france24",
+            "kind": "PROVIDER",
+            "internalProviderId": "ES"
+          }
+        ],
+        "variant": {
+          "group": "int.france24",
+          "kind": "LANGUAGE",
+          "code": "es",
+          "label": "Español"
+        },
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "448584"
+          }
+        ]
+      }
+    },
+    {
+      "channel": {
+        "id": "int.france24-ar",
+        "displayName": "France 24 (العربية)",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/wo/france24.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "france24",
+            "kind": "PROVIDER",
+            "internalProviderId": "AR"
+          }
+        ],
+        "variant": {
+          "group": "int.france24",
+          "kind": "LANGUAGE",
+          "code": "ar",
+          "label": "العربية"
+        }
+      }
+    },
+    {
+      "number": "4",
+      "channel": {
+        "id": "int.nhkworld",
+        "displayName": "NHK World",
+        "logoPath": "channels/wo/nhkworld.png",
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "nhkworld"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "76681"
+          }
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "channel": {
+        "id": "int.bvn",
+        "displayName": "BVN",
+        "logoPath": "channels/wo/bvn.png",
+        "browsable": false,
+        "searchable": false,
+        "streams": []
+      }
+    },
+    {
+      "number": "6",
+      "channel": {
+        "id": "int.icitelevision",
+        "displayName": "ICI Télévision",
+        "logoPath": "channels/wo/icitelevision.png",
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "icitelevision"
+          }
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "channel": {
+        "id": "int.arirang",
+        "displayName": "Arirang (아리랑)",
+        "logoPath": "channels/wo/arirang.png",
+        "browsable": false,
+        "searchable": false,
+        "streams": []
+      }
+    },
+    {
+      "number": "8",
+      "channel": {
+        "id": "int.dw",
+        "displayName": "DW",
+        "logoPath": "channels/wo/dw.png",
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "dw-en"
+          }
+        ],
+        "variant": {
+          "group": "int.dw",
+          "kind": "LANGUAGE",
+          "code": "en",
+          "label": "English"
+        },
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "55871"
+          }
+        ]
+      }
+    },
+    {
+      "channel": {
+        "id": "int.dw-ar",
+        "displayName": "DW (العربية)",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/wo/dw.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "dw-ar"
+          }
+        ],
+        "variant": {
+          "group": "int.dw",
+          "kind": "LANGUAGE",
+          "code": "ar",
+          "label": "العربية"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.dw-es",
+        "displayName": "DW (Español)",
+        "languages": [
+          "es"
+        ],
+        "logoPath": "channels/wo/dw.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "dw-es"
+          }
+        ],
+        "variant": {
+          "group": "int.dw",
+          "kind": "LANGUAGE",
+          "code": "es",
+          "label": "Español"
+        }
+      }
+    },
+    {
+      "number": "9",
+      "channel": {
+        "id": "int.cgtn",
+        "displayName": "CGTN",
+        "logoPath": "channels/wo/cgtn.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "channel": {
+        "id": "int.cgtndocumentary",
+        "displayName": "CGTN Documentary",
+        "logoPath": "channels/wo/cgtndocumentary.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "443238"
+          }
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "channel": {
+        "id": "int.africa24",
+        "displayName": "Africa 24",
+        "logoPath": "channels/wo/africa24.png",
+        "streams": [
+          {
+            "providerId": "infomaniak",
+            "kind": "PROVIDER",
+            "internalProviderId": "africa24"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "55960"
+          }
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "channel": {
+        "id": "int.tv5mondeinfo",
+        "displayName": "TV5Monde Info",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/wo/tv5mondeinfo.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "channel": {
+        "id": "int.tv5monde",
+        "displayName": "TV5Monde",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/wo/tv5monde.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/variant.m3u8"
+          }
+        ],
+        "guideProviderId": "telerama",
+        "guideChannelCode": "205",
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C205.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "channel": {
+        "id": "int.africanews",
+        "displayName": "Africanews",
+        "originCountry": "CG",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/wo/africanews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8"
+          }
+        ],
+        "variant": {
+          "group": "int.africanews",
+          "kind": "LANGUAGE",
+          "code": "fr",
+          "label": "Français"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.africanews-en",
+        "displayName": "Africanews (English)",
+        "originCountry": "CG",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/africanews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8"
+          }
+        ],
+        "variant": {
+          "group": "int.africanews",
+          "kind": "LANGUAGE",
+          "code": "en",
+          "label": "English"
+        }
+      }
+    },
+    {
+      "number": "15",
+      "channel": {
+        "id": "int.i24news",
+        "displayName": "i24NEWS",
+        "originCountry": "IL",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/others/ic_i24news.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8"
+          }
+        ],
+        "variant": {
+          "group": "int.i24news",
+          "kind": "LANGUAGE",
+          "code": "fr",
+          "label": "Français"
+        },
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "55743"
+          }
+        ]
+      }
+    },
+    {
+      "channel": {
+        "id": "int.i24news-en",
+        "displayName": "i24NEWS (English)",
+        "originCountry": "IL",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/others/ic_i24news.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8"
+          }
+        ],
+        "variant": {
+          "group": "int.i24news",
+          "kind": "LANGUAGE",
+          "code": "en",
+          "label": "English"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.i24news-ar",
+        "displayName": "i24NEWS (العربية)",
+        "originCountry": "IL",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/others/ic_i24news.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8"
+          }
+        ],
+        "variant": {
+          "group": "int.i24news",
+          "kind": "LANGUAGE",
+          "code": "ar",
+          "label": "العربية"
+        }
+      }
+    },
+    {
+      "number": "16",
+      "channel": {
+        "id": "int.aljazeera",
+        "displayName": "Al Jazeera English",
+        "originCountry": "QA",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/aljazeera.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8"
+          }
+        ],
+        "variant": {
+          "group": "int.aljazeera",
+          "kind": "LANGUAGE",
+          "code": "en",
+          "label": "English"
+        },
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "443134"
+          }
+        ]
+      }
+    },
+    {
+      "channel": {
+        "id": "int.aljazeera-ar",
+        "displayName": "Al Jazeera (العربية)",
+        "originCountry": "QA",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/wo/aljazeera.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8"
+          }
+        ],
+        "variant": {
+          "group": "int.aljazeera",
+          "kind": "LANGUAGE",
+          "code": "ar",
+          "label": "العربية"
+        }
+      }
+    },
+    {
+      "number": "17",
+      "channel": {
+        "id": "int.aljazeeramubasher",
+        "displayName": "Al Jazeera Mubasher",
+        "originCountry": "QA",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/wo/aljazeera.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live-hls-web-ajm.getaj.net/AJM/index.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "18",
+      "channel": {
+        "id": "int.alarabiya",
+        "displayName": "Al Arabiya",
+        "originCountry": "AE",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/wo/alarabiya.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8"
+          }
+        ],
+        "variant": {
+          "group": "int.alarabiya",
+          "kind": "LANGUAGE",
+          "code": "ar",
+          "label": "العربية"
+        },
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "55875"
+          }
+        ]
+      }
+    },
+    {
+      "channel": {
+        "id": "int.alarabiya-en",
+        "displayName": "Al Arabiya English",
+        "originCountry": "SA",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/alarabiya.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8"
+          }
+        ],
+        "variant": {
+          "group": "int.alarabiya",
+          "kind": "LANGUAGE",
+          "code": "en",
+          "label": "English"
+        }
+      }
+    },
+    {
+      "number": "19",
+      "channel": {
+        "id": "int.alhadath",
+        "displayName": "Al Hadath",
+        "originCountry": "SA",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/wo/alhadath.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "20",
+      "channel": {
+        "id": "int.skynewsarabia",
+        "displayName": "Sky News Arabia",
+        "originCountry": "AE",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/wo/skynewsarabia.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://stream.skynewsarabia.com/hls/sna.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://stream.skynewsarabia.com/ott/ott.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "12477"
+          }
+        ]
+      }
+    },
+    {
+      "number": "21",
+      "channel": {
+        "id": "int.asharqnews",
+        "displayName": "Asharq News",
+        "originCountry": "SA",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/wo/asharqnews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live-news.asharq.com/asharq.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "443224"
+          }
+        ]
+      }
+    },
+    {
+      "number": "22",
+      "ref": "tr.trtarabi"
+    },
+    {
+      "number": "23",
+      "channel": {
+        "id": "int.medi1tv",
+        "displayName": "Medi1 TV Afrique",
+        "originCountry": "MA",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/ma/medi1afrique.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8"
+          }
+        ],
+        "variant": {
+          "group": "int.medi1tv",
+          "kind": "REGION",
+          "code": "afrique",
+          "label": "Afrique"
+        }
+      }
+    },
+    {
+      "channel": {
+        "id": "int.medi1tv-maghreb",
+        "displayName": "Medi1 TV Maghreb",
+        "originCountry": "MA",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/ma/medi1afrique.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8"
+          }
+        ],
+        "variant": {
+          "group": "int.medi1tv",
+          "kind": "REGION",
+          "code": "maghreb",
+          "label": "Maghreb"
+        }
+      }
+    },
+    {
+      "number": "24",
+      "channel": {
+        "id": "int.ortb",
+        "displayName": "ORTB",
+        "originCountry": "BJ",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/wo/ortb.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "443093"
+          }
+        ]
+      }
+    },
+    {
+      "number": "25",
+      "channel": {
+        "id": "int.nbcnewsnow",
+        "displayName": "NBC News NOW",
+        "originCountry": "US",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/nbcnewsnow.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001"
+          }
+        ]
+      }
+    },
+    {
+      "number": "26",
+      "channel": {
+        "id": "int.abcnewsau",
+        "displayName": "ABC News (Australia)",
+        "originCountry": "AU",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/abcnewsau.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "27",
+      "channel": {
+        "id": "int.sabcnews",
+        "displayName": "SABC News",
+        "originCountry": "ZA",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/sabcnews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "422394"
+          }
+        ]
+      }
+    },
+    {
+      "number": "28",
+      "channel": {
+        "id": "int.ndtv24x7",
+        "displayName": "NDTV 24x7",
+        "originCountry": "IN",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/ndtv24x7.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "12350"
+          }
+        ]
+      }
+    },
+    {
+      "number": "29",
+      "channel": {
+        "id": "int.telesur",
+        "displayName": "teleSUR",
+        "originCountry": "VE",
+        "languages": [
+          "es"
+        ],
+        "logoPath": "channels/wo/telesur.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "30",
+      "channel": {
+        "id": "int.bloomberg",
+        "displayName": "Bloomberg TV",
+        "originCountry": "US",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/bloomberg.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://bloomberg.com/media-manifest/streams/eu.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://bloomberg.com/media-manifest/streams/us.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "12464"
+          }
+        ]
+      }
+    },
+    {
+      "number": "31",
+      "channel": {
+        "id": "int.bloomberg-originals",
+        "displayName": "Bloomberg Originals",
+        "originCountry": "US",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/bloomberg.png",
+        "genres": [
+          "EDUCATION"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://www.bloomberg.com/media-manifest/streams/originals-global.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://bloomberg.com/media-manifest/streams/qt.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "32",
+      "channel": {
+        "id": "int.redbulltv",
+        "displayName": "Red Bull TV",
+        "originCountry": "AT",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/redbulltv.png",
+        "genres": [
+          "SPORTS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "33",
+      "channel": {
+        "id": "int.tveinternacional",
+        "displayName": "TVE Internacional",
+        "originCountry": "ES",
+        "languages": [
+          "es"
+        ],
+        "logoPath": "channels/wo/tveinternacional.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_576.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "459227"
+          }
+        ]
+      }
+    },
+    {
+      "number": "34",
+      "channel": {
+        "id": "int.traceafrica",
+        "displayName": "Trace Africa",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/wo/traceafrica.png",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "35",
+      "channel": {
+        "id": "int.traceurban",
+        "displayName": "Trace Urban",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/wo/traceurban.png",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "36",
+      "channel": {
+        "id": "int.tracecaribbean",
+        "displayName": "Trace Caribbean",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/wo/tracecaribbean.png",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "37",
+      "channel": {
+        "id": "int.tracelatina",
+        "displayName": "Trace Latina",
+        "originCountry": "FR",
+        "languages": [
+          "es"
+        ],
+        "logoPath": "channels/wo/tracelatina.png",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "38",
+      "channel": {
+        "id": "int.tracesportstars",
+        "displayName": "Trace Sport Stars",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/wo/tracesportstars.png",
+        "genres": [
+          "SPORTS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_hd/index.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "39",
+      "channel": {
+        "id": "int.chadatv",
+        "displayName": "Chada TV",
+        "originCountry": "MA",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/wo/chadatv.png",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "40",
+      "channel": {
+        "id": "int.tvmonaco",
+        "displayName": "TV Monaco",
+        "originCountry": "MC",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/wo/tvmonaco.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "41",
+      "channel": {
+        "id": "int.newsmax",
+        "displayName": "Newsmax",
+        "originCountry": "US",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/newsmax.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "42",
+      "channel": {
+        "id": "int.cheddarnews",
+        "displayName": "Cheddar News",
+        "originCountry": "US",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/cheddarnews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "43",
+      "channel": {
+        "id": "int.gong",
+        "displayName": "Gong",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/gong.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "44",
+      "channel": {
+        "id": "int.daystar",
+        "displayName": "Daystar",
+        "originCountry": "US",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/wo/daystar.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "45",
+      "channel": {
+        "id": "int.crtv",
+        "displayName": "CRTV",
+        "originCountry": "CM",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/cm/crtv.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "acan",
+            "kind": "PROVIDER",
+            "internalProviderId": "50004"
+          }
+        ]
+      }
+    },
+    {
+      "number": "46",
+      "channel": {
+        "id": "int.rtb3",
+        "displayName": "RTB 3",
+        "originCountry": "BF",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/bf/rtb3.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "infomaniak",
+            "kind": "PROVIDER",
+            "internalProviderId": "player:MP99617043325684621:12710"
+          }
+        ]
+      }
+    },
+    {
+      "number": "47",
+      "channel": {
+        "id": "int.rtbguiriko",
+        "displayName": "RTB Guiriko",
+        "originCountry": "BF",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/bf/rtbguiriko.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "infomaniak",
+            "kind": "PROVIDER",
+            "internalProviderId": "player:AH99617043325685050:12884"
+          }
+        ]
+      }
+    },
+    {
+      "number": "48",
+      "channel": {
+        "id": "int.teletchad",
+        "displayName": "Télé Tchad",
+        "originCountry": "TD",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/wo/teletchad.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "49",
+      "channel": {
+        "id": "int.telesahel",
+        "displayName": "Télé Sahel",
+        "originCountry": "NE",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/wo/telesahel.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://mediaserver1.castpin.com/hls/telesahel/index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "50",
+      "channel": {
+        "id": "int.espacetv",
+        "displayName": "Espace TV",
+        "originCountry": "GN",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/wo/espacetv.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "51",
+      "channel": {
+        "id": "int.elwatania1",
+        "displayName": "El Watania 1",
+        "originCountry": "TN",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/tn/watania1.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

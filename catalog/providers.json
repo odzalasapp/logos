@@ -1,0 +1,156 @@
+[
+  {
+    "id": "direct",
+    "name": "Flux direct du diffuseur",
+    "capabilities": [
+      "LIVE"
+    ]
+  },
+  {
+    "id": "rtlplay",
+    "name": "RTL Play",
+    "capabilities": [
+      "LIVE"
+    ]
+  },
+  {
+    "id": "telerama",
+    "name": "Telerama",
+    "countryCodes": [
+      "FR"
+    ],
+    "capabilities": [
+      "GUIDE"
+    ]
+  },
+  {
+    "id": "rtbf",
+    "name": "RTBF Auvio",
+    "capabilities": [
+      "LIVE"
+    ]
+  },
+  {
+    "id": "site",
+    "name": "Site du diffuseur",
+    "capabilities": [
+      "LIVE"
+    ]
+  },
+  {
+    "id": "tf1plus",
+    "name": "TF1+",
+    "countryCodes": [
+      "FR"
+    ],
+    "capabilities": [
+      "LIVE",
+      "REPLAY"
+    ]
+  },
+  {
+    "id": "francetv",
+    "name": "France TV",
+    "countryCodes": [
+      "FR"
+    ],
+    "capabilities": [
+      "LIVE",
+      "REPLAY",
+      "GUIDE"
+    ]
+  },
+  {
+    "id": "dailymotion",
+    "name": "Dailymotion",
+    "capabilities": [
+      "LIVE"
+    ]
+  },
+  {
+    "id": "m6plus",
+    "name": "M6+",
+    "countryCodes": [
+      "FR"
+    ],
+    "capabilities": [
+      "LIVE",
+      "REPLAY"
+    ]
+  },
+  {
+    "id": "rmcplus",
+    "name": "RMC+",
+    "capabilities": [
+      "LIVE"
+    ]
+  },
+  {
+    "id": "infomaniak",
+    "name": "Lecteur Infomaniak",
+    "capabilities": [
+      "LIVE"
+    ]
+  },
+  {
+    "id": "arte",
+    "name": "Arte",
+    "countryCodes": [
+      "FR"
+    ],
+    "capabilities": [
+      "LIVE",
+      "REPLAY"
+    ]
+  },
+  {
+    "id": "euronews",
+    "name": "Euronews",
+    "capabilities": [
+      "LIVE"
+    ]
+  },
+  {
+    "id": "france24",
+    "name": "France 24",
+    "capabilities": [
+      "LIVE"
+    ]
+  },
+  {
+    "id": "xmltv",
+    "name": "Guide ouvert (XMLTV)",
+    "capabilities": [
+      "GUIDE"
+    ]
+  },
+  {
+    "id": "epgpw",
+    "name": "Guide ouvert (epg.pw)",
+    "capabilities": [
+      "GUIDE"
+    ]
+  },
+  {
+    "id": "acan",
+    "name": "ACAN (RTS, Sen TV)",
+    "capabilities": [
+      "LIVE"
+    ]
+  },
+  {
+    "id": "kaltura",
+    "name": "Kaltura (RTI, NCI)",
+    "capabilities": [
+      "LIVE"
+    ]
+  },
+  {
+    "id": "rtiplay",
+    "name": "RTI Play",
+    "capabilities": [
+      "GUIDE",
+      "REPLAY"
+    ]
+  }
+]

@@ -473,6 +473,535 @@
           }
         ]
       }
+    },
+    {
+      "number": "20",
+      "channel": {
+        "id": "ci.radio-rci",
+        "displayName": "Radio Côte d'Ivoire",
+        "originCountry": "CI",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/ci/radio-cote-divoire.png",
+        "coverPath": "radios/ci/radio-cote-divoire-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://play.radioking.io/radio-cote-divoire1"
+          }
+        ]
+      }
+    },
+    {
+      "number": "21",
+      "channel": {
+        "id": "ci.radio-frequence2",
+        "displayName": "Fréquence 2",
+        "originCountry": "CI",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/ci/frequence2.png",
+        "coverPath": "radios/ci/frequence2-cover.png",
+        "brandColor": "#E30613",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://play.radioking.io/frequence-2"
+          }
+        ]
+      }
+    },
+    {
+      "number": "22",
+      "channel": {
+        "id": "ci.radio-espoir",
+        "displayName": "Radio Espoir",
+        "originCountry": "CI",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/ci/radio-espoir.png",
+        "coverPath": "radios/ci/radio-espoir-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "ARTS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://dc1.serverse.com/proxy/radioespoir/stream"
+          }
+        ]
+      }
+    },
+    {
+      "number": "23",
+      "channel": {
+        "id": "ci.radio-nostalgie",
+        "displayName": "Nostalgie Côte d'Ivoire",
+        "originCountry": "CI",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/ci/nostalgie.png",
+        "coverPath": "radios/ci/nostalgie-cover.png",
+        "brandColor": "#1D1D1B",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://nostalgie.orange.ci/nostalgie2.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "24",
+      "channel": {
+        "id": "cd.radio-okapi",
+        "displayName": "Radio Okapi",
+        "originCountry": "CD",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/cd/radio-okapi.png",
+        "coverPath": "radios/cd/radio-okapi-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://servidor30-5.brlogic.com:7090/live"
+          }
+        ]
+      }
+    },
+    {
+      "number": "25",
+      "channel": {
+        "id": "sn.radio-zikfm",
+        "displayName": "Zik FM",
+        "originCountry": "SN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr",
+          "wo"
+        ],
+        "brandColor": "#E30613",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://10gb1.acangroup.org:8000/zikfm"
+          }
+        ]
+      }
+    },
+    {
+      "number": "26",
+      "channel": {
+        "id": "dz.radio-chaine1",
+        "displayName": "Radio Algérienne Chaîne 1",
+        "originCountry": "DZ",
+        "serviceType": "AUDIO",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "radios/dz/chaine1.png",
+        "coverPath": "radios/dz/chaine1-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://webradio1.tda.dz:8001/Chaine1_64K.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "27",
+      "channel": {
+        "id": "dz.radio-chaine2",
+        "displayName": "Radio Algérienne Chaîne 2",
+        "originCountry": "DZ",
+        "serviceType": "AUDIO",
+        "languages": [
+          "kab"
+        ],
+        "logoPath": "radios/dz/chaine2.png",
+        "coverPath": "radios/dz/chaine2-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://webradio2.tda.dz:8001/Chaine2_64K.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "28",
+      "channel": {
+        "id": "dz.radio-chaine3",
+        "displayName": "Radio Algérienne Chaîne 3",
+        "originCountry": "DZ",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "radios/dz/chaine3.png",
+        "coverPath": "radios/dz/chaine3-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://webradio1.tda.dz:8001/Chaine3_64K.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "29",
+      "channel": {
+        "id": "dz.radio-internationale",
+        "displayName": "Radio Algérie Internationale",
+        "originCountry": "DZ",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr",
+          "en",
+          "ar"
+        ],
+        "logoPath": "radios/dz/internationale.png",
+        "coverPath": "radios/dz/internationale-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://webradio3.tda.dz:8001/Internationale_64K.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "30",
+      "channel": {
+        "id": "dz.radio-jilfm",
+        "displayName": "Jil FM",
+        "originCountry": "DZ",
+        "serviceType": "AUDIO",
+        "languages": [
+          "ar",
+          "fr"
+        ],
+        "logoPath": "radios/dz/jilfm.png",
+        "coverPath": "radios/dz/jilfm-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://webradio1.tda.dz:8001/Jeunesse_64K.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "31",
+      "channel": {
+        "id": "dz.radio-coran",
+        "displayName": "Radio Coran (Algérie)",
+        "originCountry": "DZ",
+        "serviceType": "AUDIO",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "radios/dz/coran.png",
+        "coverPath": "radios/dz/coran-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "ARTS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://webradio1.tda.dz:8001/Coran_64K.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "32",
+      "channel": {
+        "id": "dz.radio-culture",
+        "displayName": "Radio Culture (Algérie)",
+        "originCountry": "DZ",
+        "serviceType": "AUDIO",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "radios/dz/culture.png",
+        "coverPath": "radios/dz/culture-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "ARTS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://webradio3.tda.dz:8001/Culture_64K.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "33",
+      "channel": {
+        "id": "dz.radio-zamanfm",
+        "displayName": "Zaman FM",
+        "originCountry": "DZ",
+        "serviceType": "AUDIO",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "radios/dz/zamanfm.png",
+        "coverPath": "radios/dz/zamanfm-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://webradio2.tda.dz:8001/Zamen_64K.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "number": "34",
+      "channel": {
+        "id": "tn.radio-nationale",
+        "displayName": "Radio Nationale (Tunisie)",
+        "originCountry": "TN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "radios/tn/nationale.png",
+        "coverPath": "radios/tn/nationale-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://radio.radiotunisienne.tn/nationale"
+          }
+        ]
+      }
+    },
+    {
+      "number": "35",
+      "channel": {
+        "id": "tn.radio-rtci",
+        "displayName": "RTCI",
+        "originCountry": "TN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr",
+          "en"
+        ],
+        "logoPath": "radios/tn/rtci.png",
+        "coverPath": "radios/tn/rtci-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://radio.radiotunisienne.tn/rtci"
+          }
+        ]
+      }
+    },
+    {
+      "number": "36",
+      "channel": {
+        "id": "tn.radio-jeunes",
+        "displayName": "Radio Jeunes (Tunisie)",
+        "originCountry": "TN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "radios/tn/jeunes.png",
+        "coverPath": "radios/tn/jeunes-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "MUSIC"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://radio.radiotunisienne.tn/jeunes"
+          }
+        ]
+      }
+    },
+    {
+      "number": "37",
+      "channel": {
+        "id": "tn.radio-culturelle",
+        "displayName": "Radio Culturelle (Tunisie)",
+        "originCountry": "TN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "radios/tn/culturelle.png",
+        "coverPath": "radios/tn/culturelle-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "ARTS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://radio.radiotunisienne.tn/culturelle"
+          }
+        ]
+      }
+    },
+    {
+      "number": "38",
+      "channel": {
+        "id": "tn.radio-zitouna",
+        "displayName": "Radio Zitouna",
+        "originCountry": "TN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "radios/tn/zitouna.png",
+        "coverPath": "radios/tn/zitouna-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "ARTS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://radio.radiotunisienne.tn/radiozaitouna"
+          }
+        ]
+      }
+    },
+    {
+      "number": "39",
+      "channel": {
+        "id": "tn.radio-monastir",
+        "displayName": "Radio Monastir",
+        "originCountry": "TN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "radios/tn/monastir.png",
+        "coverPath": "radios/tn/monastir-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://radio.radiotunisienne.tn/monastir"
+          }
+        ]
+      }
+    },
+    {
+      "number": "40",
+      "channel": {
+        "id": "tn.radio-expressfm",
+        "displayName": "Express FM",
+        "originCountry": "TN",
+        "serviceType": "AUDIO",
+        "languages": [
+          "fr",
+          "ar"
+        ],
+        "logoPath": "radios/tn/expressfm.png",
+        "coverPath": "radios/tn/expressfm-cover.png",
+        "brandColor": "#FFFFFF",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "PROGRESSIVE",
+            "url": "https://expressfm.ice.infomaniak.ch/expressfm-64.mp3"
+          }
+        ]
+      }
     }
   ]
 }

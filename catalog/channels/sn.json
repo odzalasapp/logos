@@ -154,6 +154,29 @@
           }
         ]
       }
+    },
+    {
+      "number": "8",
+      "channel": {
+        "id": "sn.rfmtv",
+        "displayName": "RFM TV",
+        "originCountry": "SN",
+        "languages": [
+          "fr",
+          "wo"
+        ],
+        "logoPath": "channels/sn/rfmtv.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "user:telefutursmedias:x7wi5y1"
+          }
+        ]
+      }
     }
   ]
 }

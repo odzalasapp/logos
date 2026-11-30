@@ -1204,6 +1204,11 @@
             "providerId": "direct",
             "kind": "HLS",
             "url": "https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://srtblive.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8"
           }
         ],
         "guides": [
@@ -1888,6 +1893,73 @@
             "providerId": "direct",
             "kind": "HLS",
             "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "52",
+      "channel": {
+        "id": "int.benintvjunior",
+        "displayName": "Bénin TV Junior",
+        "originCountry": "BJ",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/bj/benintvjunior.png",
+        "genres": [
+          "FAMILY_KIDS"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "53",
+      "channel": {
+        "id": "int.wataniya2",
+        "displayName": "El Watania 2",
+        "originCountry": "TN",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/tn/watania2.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "54",
+      "channel": {
+        "id": "int.radiomars",
+        "displayName": "Radio Mars TV",
+        "originCountry": "MA",
+        "languages": [
+          "ar",
+          "fr"
+        ],
+        "logoPath": "channels/ma/radiomars.png",
+        "genres": [
+          "SPORTS"
+        ],
+        "streams": [
+          {
+            "providerId": "infomaniak",
+            "kind": "PROVIDER",
+            "internalProviderId": "player:CH99617043325683612:12687"
           }
         ]
       }

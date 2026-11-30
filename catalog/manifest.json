@@ -27,7 +27,7 @@
     },
     {
       "path": "channels/sn.json",
-      "sha256": "702c94d14a57299a05e695da1c6716cf9bb1ce238774704698d555c932ec2ea0"
+      "sha256": "47df07d980aa1ef43bfed5dcf1974839eed7d7883e54f6a0daef839e7b6e1296"
     },
     {
       "path": "channels/ci.json",
@@ -47,7 +47,7 @@
     },
     {
       "path": "channels/int.json",
-      "sha256": "02c113c06745d23b61f470bea4dedb361b36680974ff37d7829caba56c41f290"
+      "sha256": "7f88ec2bed293bf57565108d42ab92b2030fd9d60c2ad93e0ae4d1bce06ec175"
     },
     {
       "path": "channels/radio-fr.json",

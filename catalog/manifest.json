@@ -1,9 +1,9 @@
 {
-  "version": 22,
+  "version": 23,
   "files": [
     {
       "path": "providers.json",
-      "sha256": "5855752293bdcd9820a7f35965a780194465f9728cee2c48b2c1330ef361b748"
+      "sha256": "0bec8627d32a32f033d1100f18129001e1827845dc8abf892122a79a09036ebb"
     },
     {
       "path": "lineups.json",
@@ -11,7 +11,7 @@
     },
     {
       "path": "channels/fr.json",
-      "sha256": "a3812bfb2c601948ed8fc26f72ac9c603e3d28658b10cf45f8f47bd278d37eee"
+      "sha256": "20f6d6458aadca6e8def1f1e2f09d897b22d6823c2b5cac8a2830ed05c4e53d4"
     },
     {
       "path": "channels/be.json",

@@ -56,8 +56,7 @@
     ],
     "capabilities": [
       "LIVE",
-      "REPLAY",
-      "GUIDE"
+      "REPLAY"
     ]
   },
   {

@@ -130,6 +130,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-alpes"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55774"
           }
         ],
         "streams": [
@@ -163,6 +167,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-alsace"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55977"
           }
         ],
         "streams": [
@@ -196,6 +204,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-aquitaine"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55841"
           }
         ],
         "streams": [
@@ -229,6 +241,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-auvergne"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55887"
           }
         ],
         "streams": [
@@ -262,6 +278,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-basse-normandie"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "443095"
           }
         ],
         "streams": [
@@ -295,6 +315,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-bourgogne"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55951"
           }
         ],
         "streams": [
@@ -328,6 +352,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-bretagne"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "443106"
           }
         ],
         "streams": [
@@ -361,6 +389,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-centre-val-de-loire"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "443113"
           }
         ],
         "streams": [
@@ -394,6 +426,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-champagne-ardenne"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55721"
           }
         ],
         "streams": [
@@ -427,6 +463,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-cote-d-azur"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55928"
           }
         ],
         "streams": [
@@ -460,6 +500,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-franche-comte"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "56050"
           }
         ],
         "streams": [
@@ -493,6 +537,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-haute-normandie"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55955"
           }
         ],
         "streams": [
@@ -526,6 +574,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-languedoc-roussillon"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55891"
           }
         ],
         "streams": [
@@ -559,6 +611,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-limousin"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "443231"
           }
         ],
         "streams": [
@@ -592,6 +648,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-lorraine"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "443253"
           }
         ],
         "streams": [
@@ -625,6 +685,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-midi-pyrenees"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "443254"
           }
         ],
         "streams": [
@@ -658,6 +722,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-nord-pas-de-calais"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "56038"
           }
         ],
         "streams": [
@@ -691,6 +759,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-paris-ile-de-france"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55804"
           }
         ],
         "streams": [
@@ -724,6 +796,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-pays-de-la-loire"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "443123"
           }
         ],
         "streams": [
@@ -757,6 +833,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-picardie"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "443142"
           }
         ],
         "streams": [
@@ -790,6 +870,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-poitou-charentes"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55945"
           }
         ],
         "streams": [
@@ -823,6 +907,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-provence-alpes"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55908"
           }
         ],
         "streams": [
@@ -856,6 +944,10 @@
           {
             "providerId": "francetv",
             "channelCode": "france-3-rhone-alpes"
+          },
+          {
+            "providerId": "epgpw",
+            "channelCode": "55813"
           }
         ],
         "streams": [
@@ -2093,6 +2185,12 @@
             "kind": "PROVIDER",
             "internalProviderId": "nouvelle-caledonie-1ere"
           }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C240.api.telerama.fr"
+          }
         ]
       }
     },
@@ -2712,6 +2810,12 @@
             "providerId": "direct",
             "kind": "HLS",
             "url": "https://livekto.akamaized.net/hls/live/20000018/ktotv/master.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C110.api.telerama.fr"
           }
         ]
       }

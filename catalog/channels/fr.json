@@ -876,24 +876,36 @@
     {
       "number": "4",
       "channel": {
-        "id": "fr.canalplus",
-        "displayName": "Canal +",
+        "id": "fr.france-4",
+        "displayName": "France 4",
         "originCountry": "FR",
-        "logoPath": "channels/fr/canalplus.png",
-        "appLinkUrl": "https://www.canalplus.com",
-        "guideProviderId": "telerama",
-        "guideChannelCode": "34",
-        "streams": [
-          {
-            "providerId": "dailymotion",
-            "kind": "PROVIDER",
-            "internalProviderId": "x5gv6be"
-          }
+        "languages": [
+          "fr"
         ],
+        "logoPath": "channels/fr/france4.png",
+        "genres": [
+          "FAMILY_KIDS"
+        ],
+        "appLinkText": "France TV",
+        "appLinkUrl": "https://www.france.tv",
+        "guideProviderId": "telerama",
+        "guideChannelCode": "78",
         "guides": [
           {
+            "providerId": "francetv",
+            "channelCode": "france-4"
+          },
+          {
             "providerId": "xmltv",
-            "channelCode": "fr:C34.api.telerama.fr"
+            "channelCode": "fr:C78.api.telerama.fr"
+          }
+        ],
+        "streams": [
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "france-4",
+            "availability": "FREE_WITH_ACCOUNT"
           }
         ]
       }
@@ -957,6 +969,44 @@
           {
             "providerId": "xmltv",
             "channelCode": "fr:C118.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "ref": "int.arte"
+    },
+    {
+      "number": "8",
+      "channel": {
+        "id": "fr.lcp",
+        "displayName": "LCP Assemblée Nationale",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/lcp.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://lcp.fr/",
+        "guideProviderId": "telerama",
+        "guideChannelCode": "234",
+        "streams": [
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "lcp"
+          },
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "user:LCP:xgepjr",
+            "availability": "FREE"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C234.api.telerama.fr"
           }
         ]
       }
@@ -1054,78 +1104,35 @@
       }
     },
     {
-      "number": "13",
+      "number": "12",
       "channel": {
-        "id": "fr.lcp",
-        "displayName": "LCP Assemblée Nationale",
+        "id": "fr.gulli",
+        "displayName": "Gulli",
         "originCountry": "FR",
-        "logoPath": "channels/fr/lcp.png",
-        "genres": [
-          "NEWS"
-        ],
-        "appLinkUrl": "https://lcp.fr/",
-        "guideProviderId": "telerama",
-        "guideChannelCode": "234",
-        "streams": [
-          {
-            "providerId": "francetv",
-            "kind": "PROVIDER",
-            "internalProviderId": "lcp"
-          },
-          {
-            "providerId": "dailymotion",
-            "kind": "PROVIDER",
-            "internalProviderId": "user:LCP:xgepjr",
-            "availability": "FREE"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "xmltv",
-            "channelCode": "fr:C234.api.telerama.fr"
-          }
-        ]
-      }
-    },
-    {
-      "number": "14",
-      "channel": {
-        "id": "fr.france-4",
-        "displayName": "France 4",
-        "originCountry": "FR",
-        "languages": [
-          "fr"
-        ],
-        "logoPath": "channels/fr/france4.png",
+        "logoPath": "channels/fr/gulli.png",
         "genres": [
           "FAMILY_KIDS"
         ],
-        "appLinkText": "France TV",
-        "appLinkUrl": "https://www.france.tv",
         "guideProviderId": "telerama",
-        "guideChannelCode": "78",
-        "guides": [
-          {
-            "providerId": "francetv",
-            "channelCode": "france-4"
-          },
-          {
-            "providerId": "xmltv",
-            "channelCode": "fr:C78.api.telerama.fr"
-          }
-        ],
+        "guideChannelCode": "482",
         "streams": [
           {
-            "providerId": "francetv",
+            "providerId": "m6plus",
             "kind": "PROVIDER",
-            "internalProviderId": "france-4",
+            "internalProviderId": "gulli",
             "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C482.api.telerama.fr"
           }
         ]
       }
     },
     {
-      "number": "15",
+      "number": "13",
       "channel": {
         "id": "fr.bfmtv",
         "displayName": "BFM TV",
@@ -1158,7 +1165,7 @@
       }
     },
     {
-      "number": "16",
+      "number": "14",
       "channel": {
         "id": "fr.cnews",
         "displayName": "CNews",
@@ -1186,6 +1193,76 @@
       }
     },
     {
+      "number": "15",
+      "channel": {
+        "id": "fr.lci",
+        "displayName": "LCI",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/lci.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkText": "TF1+",
+        "appLinkUrl": "https://www.tf1.fr",
+        "guideProviderId": "telerama",
+        "guideChannelCode": "112",
+        "streams": [
+          {
+            "providerId": "tf1plus",
+            "kind": "PROVIDER",
+            "internalProviderId": "lci",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C112.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "channel": {
+        "id": "fr.franceinfo",
+        "displayName": "France Info",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/franceinfo.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkText": "France TV",
+        "appLinkUrl": "https://www.france.tv",
+        "guideProviderId": "telerama",
+        "guideChannelCode": "2111",
+        "guides": [
+          {
+            "providerId": "francetv",
+            "channelCode": "franceinfo"
+          },
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C2111.api.telerama.fr"
+          }
+        ],
+        "streams": [
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "franceinfo",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ]
+      }
+    },
+    {
       "number": "17",
       "channel": {
         "id": "fr.cstar",
@@ -1206,34 +1283,6 @@
           {
             "providerId": "xmltv",
             "channelCode": "fr:C458.api.telerama.fr"
-          }
-        ]
-      }
-    },
-    {
-      "number": "18",
-      "channel": {
-        "id": "fr.gulli",
-        "displayName": "Gulli",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/gulli.png",
-        "genres": [
-          "FAMILY_KIDS"
-        ],
-        "guideProviderId": "telerama",
-        "guideChannelCode": "482",
-        "streams": [
-          {
-            "providerId": "m6plus",
-            "kind": "PROVIDER",
-            "internalProviderId": "gulli",
-            "availability": "FREE_WITH_ACCOUNT"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "xmltv",
-            "channelCode": "fr:C482.api.telerama.fr"
           }
         ]
       }
@@ -1392,95 +1441,31 @@
     {
       "number": "25",
       "channel": {
-        "id": "fr.cherie25",
-        "displayName": "Chérie 25",
+        "id": "fr.rmclife",
+        "displayName": "RMC Life",
         "originCountry": "FR",
-        "logoPath": "channels/fr/cherie25.png",
-        "browsable": false,
-        "searchable": false,
-        "guideProviderId": "telerama",
-        "guideChannelCode": "1399",
-        "streams": [],
-        "guides": [
-          {
-            "providerId": "xmltv",
-            "channelCode": "fr:C1399.api.telerama.fr"
-          }
-        ]
-      }
-    },
-    {
-      "number": "26",
-      "channel": {
-        "id": "fr.lci",
-        "displayName": "LCI",
-        "originCountry": "FR",
-        "languages": [
-          "fr"
-        ],
-        "logoPath": "channels/fr/lci.png",
+        "brandColor": "#E4002B",
         "genres": [
-          "NEWS"
+          "ENTERTAINMENT"
         ],
-        "appLinkText": "TF1+",
-        "appLinkUrl": "https://www.tf1.fr",
-        "guideProviderId": "telerama",
-        "guideChannelCode": "112",
         "streams": [
           {
-            "providerId": "tf1plus",
+            "providerId": "rmcplus",
             "kind": "PROVIDER",
-            "internalProviderId": "lci",
+            "internalProviderId": "rmc_life",
             "availability": "FREE_WITH_ACCOUNT"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8"
           }
         ],
-        "guides": [
-          {
-            "providerId": "xmltv",
-            "channelCode": "fr:C112.api.telerama.fr"
-          }
-        ]
+        "logoPath": "channels/fr/rmclife.png"
       }
     },
     {
       "number": "27",
-      "channel": {
-        "id": "fr.franceinfo",
-        "displayName": "France Info",
-        "originCountry": "FR",
-        "languages": [
-          "fr"
-        ],
-        "logoPath": "channels/fr/franceinfo.png",
-        "genres": [
-          "NEWS"
-        ],
-        "appLinkText": "France TV",
-        "appLinkUrl": "https://www.france.tv",
-        "guideProviderId": "telerama",
-        "guideChannelCode": "2111",
-        "guides": [
-          {
-            "providerId": "francetv",
-            "channelCode": "franceinfo"
-          },
-          {
-            "providerId": "xmltv",
-            "channelCode": "fr:C2111.api.telerama.fr"
-          }
-        ],
-        "streams": [
-          {
-            "providerId": "francetv",
-            "kind": "PROVIDER",
-            "internalProviderId": "franceinfo",
-            "availability": "FREE_WITH_ACCOUNT"
-          }
-        ]
-      }
-    },
-    {
-      "number": "28",
       "channel": {
         "id": "fr.publicsenat",
         "displayName": "Public Sénat",
@@ -1511,807 +1496,7 @@
       }
     },
     {
-      "number": "29",
-      "channel": {
-        "id": "fr.tpmp",
-        "displayName": "Touche pas à mon poste",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/tpmp.png",
-        "browsable": false,
-        "searchable": false,
-        "appLinkUrl": "https://www.dailymotion.com/tpmp",
-        "streams": []
-      }
-    },
-    {
       "number": "30",
-      "channel": {
-        "id": "fr.antennereunion",
-        "displayName": "Antenne Réunion",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/antennereunion.jpg",
-        "streams": [
-          {
-            "providerId": "direct",
-            "kind": "HLS",
-            "url": "https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01"
-          }
-        ]
-      }
-    },
-    {
-      "number": "31",
-      "channel": {
-        "id": "fr.matele",
-        "displayName": "viàMaTélé",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/viamatele.png",
-        "streams": [
-          {
-            "providerId": "site",
-            "kind": "PROVIDER",
-            "internalProviderId": "matele"
-          },
-          {
-            "providerId": "direct",
-            "kind": "HLS",
-            "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "443180"
-          }
-        ]
-      }
-    },
-    {
-      "number": "32",
-      "channel": {
-        "id": "fr.moselletv",
-        "displayName": "Moselle TV",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/moselletv.png",
-        "browsable": false,
-        "searchable": false,
-        "streams": []
-      }
-    },
-    {
-      "number": "33",
-      "channel": {
-        "id": "fr.viaoccitanie",
-        "displayName": "viàOccitanie",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/viaoccitanie.png",
-        "browsable": false,
-        "searchable": false,
-        "streams": []
-      }
-    },
-    {
-      "number": "34",
-      "channel": {
-        "id": "fr.viatelepaese",
-        "displayName": "viàTéléPaese",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/viatelepaese.png",
-        "browsable": false,
-        "searchable": false,
-        "streams": []
-      }
-    },
-    {
-      "number": "35",
-      "channel": {
-        "id": "fr.viavosges",
-        "displayName": "viàVosges",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/viavosges.png",
-        "browsable": false,
-        "searchable": false,
-        "streams": []
-      }
-    },
-    {
-      "number": "36",
-      "channel": {
-        "id": "fr.biptv",
-        "displayName": "BIP TV",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/biptv.png",
-        "streams": [
-          {
-            "providerId": "site",
-            "kind": "PROVIDER",
-            "internalProviderId": "biptv"
-          }
-        ]
-      }
-    },
-    {
-      "number": "37",
-      "channel": {
-        "id": "fr.20minutes",
-        "displayName": "20 Minutes Île de France",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/20minutes.png",
-        "streams": [
-          {
-            "providerId": "site",
-            "kind": "PROVIDER",
-            "internalProviderId": "20minutes"
-          }
-        ]
-      }
-    },
-    {
-      "number": "38",
-      "channel": {
-        "id": "fr.telenantes",
-        "displayName": "TéléNantes",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/telenantes.png",
-        "guideProviderId": "telerama",
-        "guideChannelCode": "491",
-        "streams": [
-          {
-            "providerId": "dailymotion",
-            "kind": "PROVIDER",
-            "internalProviderId": "xa16ocm"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "xmltv",
-            "channelCode": "fr:C491.api.telerama.fr"
-          }
-        ]
-      }
-    },
-    {
-      "number": "39",
-      "channel": {
-        "id": "fr.tvr",
-        "displayName": "TVR",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/tvr.png",
-        "streams": [
-          {
-            "providerId": "site",
-            "kind": "PROVIDER",
-            "internalProviderId": "tvr"
-          }
-        ]
-      }
-    },
-    {
-      "number": "40",
-      "channel": {
-        "id": "fr.tvt",
-        "displayName": "TVT Val de Loire",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/tvt.png",
-        "browsable": false,
-        "searchable": false,
-        "streams": []
-      }
-    },
-    {
-      "number": "41",
-      "channel": {
-        "id": "fr.tvvendee",
-        "displayName": "TV Vendée",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/tvvendee.png",
-        "browsable": false,
-        "searchable": false,
-        "streams": []
-      }
-    },
-    {
-      "number": "43",
-      "channel": {
-        "id": "fr.weo",
-        "displayName": "Wéo TV",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/weo.png",
-        "browsable": false,
-        "searchable": false,
-        "streams": []
-      }
-    },
-    {
-      "number": "44",
-      "channel": {
-        "id": "fr.bsmart",
-        "displayName": "B Smart",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/bsmart.png",
-        "streams": [
-          {
-            "providerId": "dailymotion",
-            "kind": "PROVIDER",
-            "internalProviderId": "x7tn4fp"
-          }
-        ]
-      }
-    },
-    {
-      "number": "45",
-      "channel": {
-        "id": "fr.europe1",
-        "displayName": "Europe 1",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/europe1.png",
-        "streams": [
-          {
-            "providerId": "dailymotion",
-            "kind": "PROVIDER",
-            "internalProviderId": "user:Europe1fr:xqjkfz"
-          },
-          {
-            "providerId": "direct",
-            "kind": "HLS",
-            "url": "https://europe1.lmn.fm/europe1-live/playlist.m3u8"
-          }
-        ]
-      }
-    },
-    {
-      "number": "46",
-      "channel": {
-        "id": "fr.franceinter",
-        "displayName": "France Inter",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/franceinter.png",
-        "streams": [
-          {
-            "providerId": "dailymotion",
-            "kind": "PROVIDER",
-            "internalProviderId": "x17qw0a"
-          },
-          {
-            "providerId": "francetv",
-            "kind": "PROVIDER",
-            "internalProviderId": "france-inter"
-          }
-        ]
-      }
-    },
-    {
-      "number": "47",
-      "channel": {
-        "id": "fr.funradio",
-        "displayName": "Fun Radio",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/funradio.png",
-        "streams": [
-          {
-            "providerId": "dailymotion",
-            "kind": "PROVIDER",
-            "internalProviderId": "xxtuy6"
-          }
-        ]
-      }
-    },
-    {
-      "number": "48",
-      "channel": {
-        "id": "fr.rtl",
-        "displayName": "RTL",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/rtl.png",
-        "streams": [
-          {
-            "providerId": "dailymotion",
-            "kind": "PROVIDER",
-            "internalProviderId": "user:rtl-fr:xl1km0"
-          }
-        ]
-      }
-    },
-    {
-      "number": "49",
-      "channel": {
-        "id": "fr.rtl2",
-        "displayName": "RTL 2",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/rtl2.png",
-        "streams": [
-          {
-            "providerId": "dailymotion",
-            "kind": "PROVIDER",
-            "internalProviderId": "x2tzzpj"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "55714"
-          }
-        ]
-      }
-    },
-    {
-      "number": "50",
-      "channel": {
-        "id": "fr.sudradio",
-        "displayName": "Sud Radio",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/sudradio.png",
-        "streams": [
-          {
-            "providerId": "dailymotion",
-            "kind": "PROVIDER",
-            "internalProviderId": "x8jqxru"
-          }
-        ]
-      }
-    },
-    {
-      "number": "51",
-      "channel": {
-        "id": "fr.le-figaro",
-        "displayName": "LE FIGARO",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/lefigaro.png",
-        "streams": [
-          {
-            "providerId": "direct",
-            "kind": "HLS",
-            "url": "https://static.lefigaro.fr/secom/tnt.m3u8"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "448596"
-          }
-        ]
-      }
-    },
-    {
-      "number": "52",
-      "channel": {
-        "id": "fr.etv",
-        "displayName": "ETV",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/etv.webp",
-        "streams": [
-          {
-            "providerId": "infomaniak",
-            "kind": "PROVIDER",
-            "internalProviderId": "etv"
-          },
-          {
-            "providerId": "direct",
-            "kind": "HLS",
-            "url": "https://liveingesta318.cdnmedia.tv/tvetvlive/smil:rtmp01.smil/playlist.m3u8"
-          }
-        ]
-      }
-    },
-    {
-      "number": "53",
-      "channel": {
-        "id": "fr.adhtv",
-        "displayName": "alpe d'huez télévision",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/adhtv.webp",
-        "streams": [
-          {
-            "providerId": "infomaniak",
-            "kind": "PROVIDER",
-            "internalProviderId": "adhtv"
-          },
-          {
-            "providerId": "direct",
-            "kind": "HLS",
-            "url": "https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8"
-          }
-        ]
-      }
-    },
-    {
-      "number": "54",
-      "channel": {
-        "id": "fr.canal32",
-        "displayName": "TV TROYES ET AUBE",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/canal32.jpeg",
-        "streams": [
-          {
-            "providerId": "direct",
-            "kind": "HLS",
-            "url": "https://canal32-lineaire.b-cdn.net/master.m3u8"
-          },
-          {
-            "providerId": "dailymotion",
-            "kind": "PROVIDER",
-            "internalProviderId": "xa23uja",
-            "availability": "FREE"
-          }
-        ]
-      }
-    },
-    {
-      "number": "55",
-      "channel": {
-        "id": "fr.puissancetelevision",
-        "displayName": "Puissance Télévision",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/puissancetelevision.png",
-        "streams": [
-          {
-            "providerId": "infomaniak",
-            "kind": "PROVIDER",
-            "internalProviderId": "puissancetelevision"
-          },
-          {
-            "providerId": "direct",
-            "kind": "HLS",
-            "url": "https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "448602"
-          }
-        ]
-      }
-    },
-    {
-      "number": "56",
-      "channel": {
-        "id": "fr.bfmbusiness",
-        "displayName": "BFM Business",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/bfmbusiness.png",
-        "genres": [
-          "NEWS"
-        ],
-        "guideProviderId": "telerama",
-        "guideChannelCode": "1073",
-        "streams": [
-          {
-            "providerId": "site",
-            "kind": "PROVIDER",
-            "internalProviderId": "bfmbusiness"
-          },
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "bfm_business",
-            "availability": "FREE_WITH_ACCOUNT"
-          },
-          {
-            "providerId": "direct",
-            "kind": "HLS",
-            "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "xmltv",
-            "channelCode": "fr:C1073.api.telerama.fr"
-          }
-        ]
-      }
-    },
-    {
-      "number": "57",
-      "channel": {
-        "id": "fr.bfm2",
-        "displayName": "BFM2",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/bfm2.png",
-        "genres": [
-          "NEWS"
-        ],
-        "streams": [
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "bfm_2",
-            "availability": "FREE_WITH_ACCOUNT"
-          },
-          {
-            "providerId": "direct",
-            "kind": "HLS",
-            "url": "https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "448549"
-          }
-        ]
-      }
-    },
-    {
-      "number": "58",
-      "channel": {
-        "id": "fr.rmclife",
-        "displayName": "RMC Life",
-        "originCountry": "FR",
-        "brandColor": "#E4002B",
-        "genres": [
-          "ENTERTAINMENT"
-        ],
-        "streams": [
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "rmc_life",
-            "availability": "FREE_WITH_ACCOUNT"
-          },
-          {
-            "providerId": "direct",
-            "kind": "HLS",
-            "url": "https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8"
-          }
-        ],
-        "logoPath": "channels/fr/rmclife.png"
-      }
-    },
-    {
-      "number": "59",
-      "channel": {
-        "id": "fr.rmc",
-        "displayName": "RMC",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/rmc.png",
-        "genres": [
-          "NEWS",
-          "SPORTS"
-        ],
-        "streams": [
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "rmc",
-            "availability": "FREE_WITH_ACCOUNT"
-          }
-        ]
-      }
-    },
-    {
-      "number": "60",
-      "channel": {
-        "id": "fr.techandco",
-        "displayName": "Tech & Co",
-        "originCountry": "FR",
-        "logoPath": "channels/fr/01net.png",
-        "genres": [
-          "TECH_SCIENCE"
-        ],
-        "streams": [
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "bfm_tech",
-            "availability": "FREE_WITH_ACCOUNT"
-          }
-        ]
-      }
-    },
-    {
-      "number": "61",
-      "channel": {
-        "id": "fr.bfmgrandsreportages",
-        "displayName": "BFM Grands Reportages",
-        "originCountry": "FR",
-        "brandColor": "#0B2D6B",
-        "genres": [
-          "NEWS",
-          "EDUCATION"
-        ],
-        "streams": [
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "bfm_grands_reportages",
-            "availability": "FREE_WITH_ACCOUNT"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "448609"
-          }
-        ],
-        "logoPath": "channels/fr/bfmgrandsreportages.png"
-      }
-    },
-    {
-      "number": "62",
-      "channel": {
-        "id": "fr.rmcmystere",
-        "displayName": "RMC Mystère",
-        "originCountry": "FR",
-        "brandColor": "#3B1F5C",
-        "genres": [
-          "ENTERTAINMENT"
-        ],
-        "streams": [
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "rmc_mystere",
-            "availability": "FREE_WITH_ACCOUNT"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "435856"
-          }
-        ],
-        "logoPath": "channels/fr/rmcmystere.png"
-      }
-    },
-    {
-      "number": "63",
-      "channel": {
-        "id": "fr.rmcwow",
-        "displayName": "RMC WOW",
-        "originCountry": "FR",
-        "brandColor": "#F05A28",
-        "genres": [
-          "ENTERTAINMENT"
-        ],
-        "streams": [
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "rmc_wow",
-            "availability": "FREE_WITH_ACCOUNT"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "435857"
-          }
-        ],
-        "logoPath": "channels/fr/rmcwow.png"
-      }
-    },
-    {
-      "number": "64",
-      "channel": {
-        "id": "fr.rmcmecanic",
-        "displayName": "RMC Mécanic",
-        "originCountry": "FR",
-        "brandColor": "#2E3A46",
-        "genres": [
-          "LIFE_STYLE"
-        ],
-        "streams": [
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "rmc_mecanic",
-            "availability": "FREE_WITH_ACCOUNT"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "435858"
-          }
-        ],
-        "logoPath": "channels/fr/rmcmecanic.png"
-      }
-    },
-    {
-      "number": "65",
-      "channel": {
-        "id": "fr.rmcalertesecours",
-        "displayName": "RMC Alerte Secours",
-        "originCountry": "FR",
-        "brandColor": "#C8102E",
-        "genres": [
-          "ENTERTAINMENT"
-        ],
-        "streams": [
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "rmc_alerte_secours",
-            "availability": "FREE_WITH_ACCOUNT"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "448550"
-          }
-        ],
-        "logoPath": "channels/fr/rmcalertesecours.png"
-      }
-    },
-    {
-      "number": "66",
-      "channel": {
-        "id": "fr.afterfoottv",
-        "displayName": "After Foot TV",
-        "originCountry": "FR",
-        "brandColor": "#00A859",
-        "genres": [
-          "SPORTS"
-        ],
-        "streams": [
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "after_foot_tv",
-            "availability": "FREE_WITH_ACCOUNT"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "448599"
-          }
-        ],
-        "logoPath": "channels/fr/afterfoottv.png"
-      }
-    },
-    {
-      "number": "67",
-      "channel": {
-        "id": "fr.brut",
-        "displayName": "Brut",
-        "originCountry": "FR",
-        "brandColor": "#111111",
-        "genres": [
-          "NEWS"
-        ],
-        "streams": [
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "brut",
-            "availability": "FREE_WITH_ACCOUNT"
-          }
-        ],
-        "logoPath": "channels/fr/brut.png"
-      }
-    },
-    {
-      "number": "68",
-      "channel": {
-        "id": "fr.jiraidormirchezvous",
-        "displayName": "J'irai dormir chez vous",
-        "originCountry": "FR",
-        "brandColor": "#F2B705",
-        "genres": [
-          "TRAVEL"
-        ],
-        "streams": [
-          {
-            "providerId": "rmcplus",
-            "kind": "PROVIDER",
-            "internalProviderId": "j_irai_dormir_chez_vous",
-            "availability": "FREE_WITH_ACCOUNT"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "448604"
-          }
-        ],
-        "logoPath": "channels/fr/jiraidormirchezvous.png"
-      }
-    },
-    {
-      "number": "69",
       "channel": {
         "id": "fr.bfmlyon",
         "displayName": "BFM Lyon",
@@ -2648,33 +1833,7 @@
       }
     },
     {
-      "number": "70",
-      "channel": {
-        "id": "fr.lyoncapitaletv",
-        "displayName": "Lyon Capitale TV",
-        "originCountry": "FR",
-        "brandColor": "#C8102E",
-        "genres": [
-          "NEWS"
-        ],
-        "streams": [
-          {
-            "providerId": "dailymotion",
-            "kind": "PROVIDER",
-            "internalProviderId": "user:LyonCapTV:x7z3zqa"
-          }
-        ],
-        "guides": [
-          {
-            "providerId": "epgpw",
-            "channelCode": "443201"
-          }
-        ],
-        "logoPath": "channels/fr/lyoncapitaletv.png"
-      }
-    },
-    {
-      "number": "71",
+      "number": "31",
       "channel": {
         "id": "fr.angerstele",
         "displayName": "Angers Télé",
@@ -2700,39 +1859,681 @@
       }
     },
     {
-      "number": "72",
-      "ref": "int.tv5mondeinfo"
+      "number": "32",
+      "channel": {
+        "id": "fr.8montblanc",
+        "displayName": "8 Mont-Blanc",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/tv8montblanc.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.8montblanc.fr/le-direct",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "x3wqv8b"
+          }
+        ]
+      }
     },
     {
-      "number": "73",
-      "ref": "int.tv5monde"
+      "number": "33",
+      "channel": {
+        "id": "fr.tebeo",
+        "displayName": "Tébéo",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/tebeo.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.tebeo.bzh/direct",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8"
+          }
+        ]
+      }
     },
     {
-      "number": "74",
-      "ref": "int.traceafrica"
+      "number": "34",
+      "channel": {
+        "id": "fr.telenantes",
+        "displayName": "TéléNantes",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/telenantes.png",
+        "guideProviderId": "telerama",
+        "guideChannelCode": "491",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "xa16ocm"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C491.api.telerama.fr"
+          }
+        ]
+      }
     },
     {
-      "number": "75",
-      "ref": "int.traceurban"
+      "number": "35",
+      "channel": {
+        "id": "fr.20minutes",
+        "displayName": "20 Minutes Île de France",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/20minutes.png",
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "20minutes"
+          }
+        ]
+      }
     },
     {
-      "number": "76",
-      "ref": "int.tracecaribbean"
+      "number": "36",
+      "channel": {
+        "id": "fr.canal32",
+        "displayName": "TV TROYES ET AUBE",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/canal32.jpeg",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://canal32-lineaire.b-cdn.net/master.m3u8"
+          },
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "xa23uja",
+            "availability": "FREE"
+          }
+        ]
+      }
     },
     {
-      "number": "77",
-      "ref": "int.tracelatina"
+      "number": "37",
+      "channel": {
+        "id": "fr.le-figaro",
+        "displayName": "LE FIGARO",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/lefigaro.png",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://static.lefigaro.fr/secom/tnt.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "448596"
+          }
+        ]
+      }
     },
     {
-      "number": "78",
-      "ref": "int.tracesportstars"
+      "number": "38",
+      "channel": {
+        "id": "fr.matele",
+        "displayName": "viàMaTélé",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/viamatele.png",
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "matele"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "443180"
+          }
+        ]
+      }
     },
     {
-      "number": "79",
-      "ref": "int.gong"
+      "number": "39",
+      "channel": {
+        "id": "fr.tvr",
+        "displayName": "TVR",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/tvr.png",
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "tvr"
+          }
+        ]
+      }
     },
     {
-      "number": "80",
+      "number": "40",
+      "channel": {
+        "id": "fr.biptv",
+        "displayName": "BIP TV",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/biptv.png",
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "biptv"
+          }
+        ]
+      }
+    },
+    {
+      "number": "41",
+      "channel": {
+        "id": "fr.antennereunion",
+        "displayName": "Antenne Réunion",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/antennereunion.jpg",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01"
+          }
+        ]
+      }
+    },
+    {
+      "number": "42",
+      "channel": {
+        "id": "fr.kwezitv",
+        "displayName": "Kwézi TV",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/kwezitv.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.linfokwezi.fr",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://vps-fa38d486.vps.ovh.net/hls/direct.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "43",
+      "channel": {
+        "id": "fr.nouvelle-caledonie-1ere",
+        "displayName": "Nouvelle-Calédonie La 1ère",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/nouvellecaledonie1ere.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "nouvelle-caledonie-1ere"
+          }
+        ]
+      }
+    },
+    {
+      "number": "44",
+      "ref": "es.kanaldude"
+    },
+    {
+      "number": "45",
+      "channel": {
+        "id": "fr.lyoncapitaletv",
+        "displayName": "Lyon Capitale TV",
+        "originCountry": "FR",
+        "brandColor": "#C8102E",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "user:LyonCapTV:x7z3zqa"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "443201"
+          }
+        ],
+        "logoPath": "channels/fr/lyoncapitaletv.png"
+      }
+    },
+    {
+      "number": "46",
+      "channel": {
+        "id": "fr.etv",
+        "displayName": "ETV",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/etv.webp",
+        "streams": [
+          {
+            "providerId": "infomaniak",
+            "kind": "PROVIDER",
+            "internalProviderId": "etv"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://liveingesta318.cdnmedia.tv/tvetvlive/smil:rtmp01.smil/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "47",
+      "channel": {
+        "id": "fr.adhtv",
+        "displayName": "alpe d'huez télévision",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/adhtv.webp",
+        "streams": [
+          {
+            "providerId": "infomaniak",
+            "kind": "PROVIDER",
+            "internalProviderId": "adhtv"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "48",
+      "channel": {
+        "id": "fr.puissancetelevision",
+        "displayName": "Puissance Télévision",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/puissancetelevision.png",
+        "streams": [
+          {
+            "providerId": "infomaniak",
+            "kind": "PROVIDER",
+            "internalProviderId": "puissancetelevision"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "448602"
+          }
+        ]
+      }
+    },
+    {
+      "number": "50",
+      "channel": {
+        "id": "fr.bfmbusiness",
+        "displayName": "BFM Business",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/bfmbusiness.png",
+        "genres": [
+          "NEWS"
+        ],
+        "guideProviderId": "telerama",
+        "guideChannelCode": "1073",
+        "streams": [
+          {
+            "providerId": "site",
+            "kind": "PROVIDER",
+            "internalProviderId": "bfmbusiness"
+          },
+          {
+            "providerId": "rmcplus",
+            "kind": "PROVIDER",
+            "internalProviderId": "bfm_business",
+            "availability": "FREE_WITH_ACCOUNT"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C1073.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "number": "51",
+      "channel": {
+        "id": "fr.bfm2",
+        "displayName": "BFM2",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/bfm2.png",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "rmcplus",
+            "kind": "PROVIDER",
+            "internalProviderId": "bfm_2",
+            "availability": "FREE_WITH_ACCOUNT"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "448549"
+          }
+        ]
+      }
+    },
+    {
+      "number": "52",
+      "channel": {
+        "id": "fr.rmc",
+        "displayName": "RMC",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/rmc.png",
+        "genres": [
+          "NEWS",
+          "SPORTS"
+        ],
+        "streams": [
+          {
+            "providerId": "rmcplus",
+            "kind": "PROVIDER",
+            "internalProviderId": "rmc",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ]
+      }
+    },
+    {
+      "number": "53",
+      "channel": {
+        "id": "fr.techandco",
+        "displayName": "Tech & Co",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/01net.png",
+        "genres": [
+          "TECH_SCIENCE"
+        ],
+        "streams": [
+          {
+            "providerId": "rmcplus",
+            "kind": "PROVIDER",
+            "internalProviderId": "bfm_tech",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ]
+      }
+    },
+    {
+      "number": "54",
+      "channel": {
+        "id": "fr.bfmgrandsreportages",
+        "displayName": "BFM Grands Reportages",
+        "originCountry": "FR",
+        "brandColor": "#0B2D6B",
+        "genres": [
+          "NEWS",
+          "EDUCATION"
+        ],
+        "streams": [
+          {
+            "providerId": "rmcplus",
+            "kind": "PROVIDER",
+            "internalProviderId": "bfm_grands_reportages",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "448609"
+          }
+        ],
+        "logoPath": "channels/fr/bfmgrandsreportages.png"
+      }
+    },
+    {
+      "number": "55",
+      "channel": {
+        "id": "fr.rmcmystere",
+        "displayName": "RMC Mystère",
+        "originCountry": "FR",
+        "brandColor": "#3B1F5C",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "rmcplus",
+            "kind": "PROVIDER",
+            "internalProviderId": "rmc_mystere",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "435856"
+          }
+        ],
+        "logoPath": "channels/fr/rmcmystere.png"
+      }
+    },
+    {
+      "number": "56",
+      "channel": {
+        "id": "fr.rmcwow",
+        "displayName": "RMC WOW",
+        "originCountry": "FR",
+        "brandColor": "#F05A28",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "rmcplus",
+            "kind": "PROVIDER",
+            "internalProviderId": "rmc_wow",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "435857"
+          }
+        ],
+        "logoPath": "channels/fr/rmcwow.png"
+      }
+    },
+    {
+      "number": "57",
+      "channel": {
+        "id": "fr.rmcmecanic",
+        "displayName": "RMC Mécanic",
+        "originCountry": "FR",
+        "brandColor": "#2E3A46",
+        "genres": [
+          "LIFE_STYLE"
+        ],
+        "streams": [
+          {
+            "providerId": "rmcplus",
+            "kind": "PROVIDER",
+            "internalProviderId": "rmc_mecanic",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "435858"
+          }
+        ],
+        "logoPath": "channels/fr/rmcmecanic.png"
+      }
+    },
+    {
+      "number": "58",
+      "channel": {
+        "id": "fr.rmcalertesecours",
+        "displayName": "RMC Alerte Secours",
+        "originCountry": "FR",
+        "brandColor": "#C8102E",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "streams": [
+          {
+            "providerId": "rmcplus",
+            "kind": "PROVIDER",
+            "internalProviderId": "rmc_alerte_secours",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "448550"
+          }
+        ],
+        "logoPath": "channels/fr/rmcalertesecours.png"
+      }
+    },
+    {
+      "number": "59",
+      "channel": {
+        "id": "fr.afterfoottv",
+        "displayName": "After Foot TV",
+        "originCountry": "FR",
+        "brandColor": "#00A859",
+        "genres": [
+          "SPORTS"
+        ],
+        "streams": [
+          {
+            "providerId": "rmcplus",
+            "kind": "PROVIDER",
+            "internalProviderId": "after_foot_tv",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "448599"
+          }
+        ],
+        "logoPath": "channels/fr/afterfoottv.png"
+      }
+    },
+    {
+      "number": "60",
+      "channel": {
+        "id": "fr.brut",
+        "displayName": "Brut",
+        "originCountry": "FR",
+        "brandColor": "#111111",
+        "genres": [
+          "NEWS"
+        ],
+        "streams": [
+          {
+            "providerId": "rmcplus",
+            "kind": "PROVIDER",
+            "internalProviderId": "brut",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "logoPath": "channels/fr/brut.png"
+      }
+    },
+    {
+      "number": "61",
+      "channel": {
+        "id": "fr.jiraidormirchezvous",
+        "displayName": "J'irai dormir chez vous",
+        "originCountry": "FR",
+        "brandColor": "#F2B705",
+        "genres": [
+          "TRAVEL"
+        ],
+        "streams": [
+          {
+            "providerId": "rmcplus",
+            "kind": "PROVIDER",
+            "internalProviderId": "j_irai_dormir_chez_vous",
+            "availability": "FREE_WITH_ACCOUNT"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "448604"
+          }
+        ],
+        "logoPath": "channels/fr/jiraidormirchezvous.png"
+      }
+    },
+    {
+      "number": "62",
+      "channel": {
+        "id": "fr.bsmart",
+        "displayName": "B Smart",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/bsmart.png",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "x7tn4fp"
+          }
+        ]
+      }
+    },
+    {
+      "number": "63",
       "channel": {
         "id": "fr.francetv-sport",
         "displayName": "France TV Sport",
@@ -2756,7 +2557,27 @@
       }
     },
     {
-      "number": "81",
+      "number": "64",
+      "channel": {
+        "id": "fr.sportenfrance",
+        "displayName": "Sport en France",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/sportenfrance.png",
+        "genres": [
+          "SPORTS"
+        ],
+        "appLinkUrl": "https://sportenfrance.com",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "x8sayn8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "65",
       "channel": {
         "id": "fr.francetv-docs",
         "displayName": "France TV Docs",
@@ -2780,7 +2601,7 @@
       }
     },
     {
-      "number": "82",
+      "number": "66",
       "channel": {
         "id": "fr.francetv-series",
         "displayName": "France TV Séries",
@@ -2804,7 +2625,7 @@
       }
     },
     {
-      "number": "83",
+      "number": "67",
       "channel": {
         "id": "fr.la-chaine-des-maternelles",
         "displayName": "La chaîne des Maternelles",
@@ -2828,7 +2649,7 @@
       }
     },
     {
-      "number": "84",
+      "number": "68",
       "channel": {
         "id": "fr.ina",
         "displayName": "INA",
@@ -2852,7 +2673,7 @@
       }
     },
     {
-      "number": "85",
+      "number": "69",
       "channel": {
         "id": "fr.mieux",
         "displayName": "Mieux",
@@ -2871,6 +2692,210 @@
             "providerId": "francetv",
             "kind": "PROVIDER",
             "internalProviderId": "mieux"
+          }
+        ]
+      }
+    },
+    {
+      "number": "70",
+      "channel": {
+        "id": "fr.kto",
+        "displayName": "KTO",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/kto.png",
+        "genres": [
+          "EDUCATION"
+        ],
+        "appLinkUrl": "https://www.ktotv.com",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://livekto.akamaized.net/hls/live/20000018/ktotv/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "71",
+      "channel": {
+        "id": "fr.generationstv",
+        "displayName": "Générations TV",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/generationstv.png",
+        "genres": [
+          "MUSIC"
+        ],
+        "appLinkUrl": "https://generations.fr/page/generations-tv",
+        "streams": [
+          {
+            "providerId": "infomaniak",
+            "kind": "PROVIDER",
+            "internalProviderId": "player:CB99617043325679920:1049"
+          }
+        ]
+      }
+    },
+    {
+      "number": "72",
+      "channel": {
+        "id": "fr.fashiontv",
+        "displayName": "Fashion TV Paris",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/fashiontv.png",
+        "genres": [
+          "LIFE_STYLE"
+        ],
+        "appLinkUrl": "https://www.fashiontv.com/live",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "73",
+      "ref": "int.tv5mondeinfo"
+    },
+    {
+      "number": "74",
+      "ref": "int.tv5monde"
+    },
+    {
+      "number": "75",
+      "ref": "int.traceafrica"
+    },
+    {
+      "number": "76",
+      "ref": "int.traceurban"
+    },
+    {
+      "number": "77",
+      "ref": "int.tracecaribbean"
+    },
+    {
+      "number": "78",
+      "ref": "int.tracelatina"
+    },
+    {
+      "number": "79",
+      "ref": "int.tracesportstars"
+    },
+    {
+      "number": "80",
+      "ref": "int.gong"
+    },
+    {
+      "number": "81",
+      "channel": {
+        "id": "fr.europe1",
+        "displayName": "Europe 1",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/europe1.png",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "user:Europe1fr:xqjkfz"
+          },
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://europe1.lmn.fm/europe1-live/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "82",
+      "channel": {
+        "id": "fr.franceinter",
+        "displayName": "France Inter",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/franceinter.png",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "x17qw0a"
+          },
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "france-inter"
+          }
+        ]
+      }
+    },
+    {
+      "number": "83",
+      "channel": {
+        "id": "fr.funradio",
+        "displayName": "Fun Radio",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/funradio.png",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "xxtuy6"
+          }
+        ]
+      }
+    },
+    {
+      "number": "84",
+      "channel": {
+        "id": "fr.rtl",
+        "displayName": "RTL",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/rtl.png",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "user:rtl-fr:xl1km0"
+          }
+        ]
+      }
+    },
+    {
+      "number": "85",
+      "channel": {
+        "id": "fr.rtl2",
+        "displayName": "RTL 2",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/rtl2.png",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "x2tzzpj"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "epgpw",
+            "channelCode": "55714"
+          }
+        ]
+      }
+    },
+    {
+      "number": "86",
+      "channel": {
+        "id": "fr.sudradio",
+        "displayName": "Sud Radio",
+        "originCountry": "FR",
+        "logoPath": "channels/fr/sudradio.png",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "x8jqxru"
           }
         ]
       }

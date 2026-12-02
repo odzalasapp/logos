@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "files": [
     {
       "path": "providers.json",
@@ -11,7 +11,7 @@
     },
     {
       "path": "channels/fr.json",
-      "sha256": "10dec31c9af79ccea41c0c6f02d3ca2e53ade07e556e93b42d9f5fb062e5c848"
+      "sha256": "a3812bfb2c601948ed8fc26f72ac9c603e3d28658b10cf45f8f47bd278d37eee"
     },
     {
       "path": "channels/be.json",

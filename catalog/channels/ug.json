@@ -1,0 +1,29 @@
+{
+  "lineup": "ug",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "ug.bbs",
+        "displayName": "BBS Terefayina",
+        "originCountry": "UG",
+        "languages": [
+          "lg",
+          "en"
+        ],
+        "logoPath": "channels/ug/bbs.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://bbstv.ug/live",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://bbstv.ug/hls/ch01/index.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

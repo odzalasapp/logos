@@ -1,0 +1,53 @@
+{
+  "lineup": "bi",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "bi.rtnb",
+        "displayName": "RTNB Télévision",
+        "originCountry": "BI",
+        "languages": [
+          "fr",
+          "rn"
+        ],
+        "logoPath": "channels/bi/rtnb.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.rtnb.bi",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv1-stream.rtnb.bi/hls/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "bi.rtnb2",
+        "displayName": "RTNB Chaîne 2",
+        "originCountry": "BI",
+        "languages": [
+          "fr",
+          "rn"
+        ],
+        "logoPath": "channels/bi/rtnb2.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.rtnb.bi",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv2-stream.rtnb.bi/hls/master.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

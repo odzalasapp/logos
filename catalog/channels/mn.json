@@ -1,0 +1,51 @@
+{
+  "lineup": "mn",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "mn.mnb",
+        "displayName": "MNB",
+        "originCountry": "MN",
+        "languages": [
+          "mn"
+        ],
+        "logoPath": "channels/mn/mnb.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.mnb.mn/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.mnb.mn/hls/mnb.stream.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "mn.mnbworld",
+        "displayName": "MNB World",
+        "originCountry": "MN",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/mn/mnbworld.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.mnb.mn/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.mnb.mn/hls/mnb_world.stream.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

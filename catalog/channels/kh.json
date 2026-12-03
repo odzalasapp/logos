@@ -1,0 +1,51 @@
+{
+  "lineup": "kh",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "kh.tvk",
+        "displayName": "TVK",
+        "originCountry": "KH",
+        "languages": [
+          "km"
+        ],
+        "logoPath": "channels/kh/tvk.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.tvk.gov.kh/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "kh.tvk2",
+        "displayName": "TVK 2",
+        "originCountry": "KH",
+        "languages": [
+          "km"
+        ],
+        "logoPath": "channels/kh/tvk2.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.tvk.gov.kh/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

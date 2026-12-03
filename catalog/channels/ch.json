@@ -168,6 +168,29 @@
           }
         ]
       }
+    },
+    {
+      "number": "10",
+      "channel": {
+        "id": "ch.lemanbleu",
+        "displayName": "Léman Bleu",
+        "originCountry": "CH",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/ch/lemanbleu.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.lemanbleu.ch/fr/Direct.html",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://naxoo.vedge.infomaniak.com/livecast/ik:naxoo/manifest.m3u8"
+          }
+        ]
+      }
     }
   ]
 }

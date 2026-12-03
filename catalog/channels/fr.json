@@ -2196,10 +2196,101 @@
     },
     {
       "number": "44",
-      "ref": "es.kanaldude"
+      "channel": {
+        "id": "fr.guyane-1ere",
+        "displayName": "Guyane La 1ère",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/guyane1ere.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://la1ere.franceinfo.fr/guyane/",
+        "streams": [
+          {
+            "providerId": "francetv",
+            "kind": "PROVIDER",
+            "internalProviderId": "guyane-1ere"
+          }
+        ]
+      }
     },
     {
       "number": "45",
+      "channel": {
+        "id": "fr.fusiontv",
+        "displayName": "Fusion TV",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.fusiontv.fr",
+        "streams": [
+          {
+            "providerId": "infomaniak",
+            "kind": "PROVIDER",
+            "internalProviderId": "player:71605:11390"
+          }
+        ]
+      }
+    },
+    {
+      "number": "46",
+      "channel": {
+        "id": "fr.tma",
+        "displayName": "TMA",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/tma.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.tmacaraibes.com",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://hls.tmacaraibes.com/live/index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "47",
+      "channel": {
+        "id": "fr.zitatatv",
+        "displayName": "Zitata TV",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/zitatatv.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.zitata.tv",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.zitata.tv/direct-hls/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "48",
+      "ref": "es.kanaldude"
+    },
+    {
+      "number": "49",
       "channel": {
         "id": "fr.lyoncapitaletv",
         "displayName": "Lyon Capitale TV",
@@ -2225,7 +2316,7 @@
       }
     },
     {
-      "number": "46",
+      "number": "50",
       "channel": {
         "id": "fr.etv",
         "displayName": "ETV",
@@ -2246,7 +2337,7 @@
       }
     },
     {
-      "number": "47",
+      "number": "51",
       "channel": {
         "id": "fr.adhtv",
         "displayName": "alpe d'huez télévision",
@@ -2267,7 +2358,7 @@
       }
     },
     {
-      "number": "48",
+      "number": "52",
       "channel": {
         "id": "fr.puissancetelevision",
         "displayName": "Puissance Télévision",
@@ -2294,7 +2385,7 @@
       }
     },
     {
-      "number": "50",
+      "number": "60",
       "channel": {
         "id": "fr.bfmbusiness",
         "displayName": "BFM Business",
@@ -2332,7 +2423,7 @@
       }
     },
     {
-      "number": "51",
+      "number": "61",
       "channel": {
         "id": "fr.bfm2",
         "displayName": "BFM2",
@@ -2363,7 +2454,7 @@
       }
     },
     {
-      "number": "52",
+      "number": "62",
       "channel": {
         "id": "fr.rmc",
         "displayName": "RMC",
@@ -2384,7 +2475,7 @@
       }
     },
     {
-      "number": "53",
+      "number": "63",
       "channel": {
         "id": "fr.techandco",
         "displayName": "Tech & Co",
@@ -2404,7 +2495,7 @@
       }
     },
     {
-      "number": "54",
+      "number": "64",
       "channel": {
         "id": "fr.bfmgrandsreportages",
         "displayName": "BFM Grands Reportages",
@@ -2432,7 +2523,7 @@
       }
     },
     {
-      "number": "55",
+      "number": "65",
       "channel": {
         "id": "fr.rmcmystere",
         "displayName": "RMC Mystère",
@@ -2459,7 +2550,7 @@
       }
     },
     {
-      "number": "56",
+      "number": "66",
       "channel": {
         "id": "fr.rmcwow",
         "displayName": "RMC WOW",
@@ -2486,7 +2577,7 @@
       }
     },
     {
-      "number": "57",
+      "number": "67",
       "channel": {
         "id": "fr.rmcmecanic",
         "displayName": "RMC Mécanic",
@@ -2513,7 +2604,7 @@
       }
     },
     {
-      "number": "58",
+      "number": "68",
       "channel": {
         "id": "fr.rmcalertesecours",
         "displayName": "RMC Alerte Secours",
@@ -2540,7 +2631,7 @@
       }
     },
     {
-      "number": "59",
+      "number": "69",
       "channel": {
         "id": "fr.afterfoottv",
         "displayName": "After Foot TV",
@@ -2567,7 +2658,7 @@
       }
     },
     {
-      "number": "60",
+      "number": "70",
       "channel": {
         "id": "fr.brut",
         "displayName": "Brut",
@@ -2588,7 +2679,7 @@
       }
     },
     {
-      "number": "61",
+      "number": "71",
       "channel": {
         "id": "fr.jiraidormirchezvous",
         "displayName": "J'irai dormir chez vous",
@@ -2615,7 +2706,7 @@
       }
     },
     {
-      "number": "62",
+      "number": "72",
       "channel": {
         "id": "fr.bsmart",
         "displayName": "B Smart",
@@ -2631,7 +2722,7 @@
       }
     },
     {
-      "number": "63",
+      "number": "73",
       "channel": {
         "id": "fr.francetv-sport",
         "displayName": "France TV Sport",
@@ -2655,7 +2746,7 @@
       }
     },
     {
-      "number": "64",
+      "number": "74",
       "channel": {
         "id": "fr.sportenfrance",
         "displayName": "Sport en France",
@@ -2675,7 +2766,7 @@
       }
     },
     {
-      "number": "65",
+      "number": "75",
       "channel": {
         "id": "fr.francetv-docs",
         "displayName": "France TV Docs",
@@ -2699,7 +2790,7 @@
       }
     },
     {
-      "number": "66",
+      "number": "76",
       "channel": {
         "id": "fr.francetv-series",
         "displayName": "France TV Séries",
@@ -2723,7 +2814,7 @@
       }
     },
     {
-      "number": "67",
+      "number": "77",
       "channel": {
         "id": "fr.la-chaine-des-maternelles",
         "displayName": "La chaîne des Maternelles",
@@ -2747,7 +2838,7 @@
       }
     },
     {
-      "number": "68",
+      "number": "78",
       "channel": {
         "id": "fr.ina",
         "displayName": "INA",
@@ -2771,7 +2862,7 @@
       }
     },
     {
-      "number": "69",
+      "number": "79",
       "channel": {
         "id": "fr.mieux",
         "displayName": "Mieux",
@@ -2795,7 +2886,7 @@
       }
     },
     {
-      "number": "70",
+      "number": "80",
       "channel": {
         "id": "fr.kto",
         "displayName": "KTO",
@@ -2821,7 +2912,7 @@
       }
     },
     {
-      "number": "71",
+      "number": "81",
       "channel": {
         "id": "fr.generationstv",
         "displayName": "Générations TV",
@@ -2841,7 +2932,7 @@
       }
     },
     {
-      "number": "72",
+      "number": "82",
       "channel": {
         "id": "fr.fashiontv",
         "displayName": "Fashion TV Paris",
@@ -2861,39 +2952,39 @@
       }
     },
     {
-      "number": "73",
+      "number": "83",
       "ref": "int.tv5mondeinfo"
     },
     {
-      "number": "74",
+      "number": "84",
       "ref": "int.tv5monde"
     },
     {
-      "number": "75",
+      "number": "85",
       "ref": "int.traceafrica"
     },
     {
-      "number": "76",
+      "number": "86",
       "ref": "int.traceurban"
     },
     {
-      "number": "77",
+      "number": "87",
       "ref": "int.tracecaribbean"
     },
     {
-      "number": "78",
+      "number": "88",
       "ref": "int.tracelatina"
     },
     {
-      "number": "79",
+      "number": "89",
       "ref": "int.tracesportstars"
     },
     {
-      "number": "80",
+      "number": "90",
       "ref": "int.gong"
     },
     {
-      "number": "81",
+      "number": "91",
       "channel": {
         "id": "fr.europe1",
         "displayName": "Europe 1",
@@ -2914,7 +3005,7 @@
       }
     },
     {
-      "number": "82",
+      "number": "92",
       "channel": {
         "id": "fr.franceinter",
         "displayName": "France Inter",
@@ -2935,7 +3026,7 @@
       }
     },
     {
-      "number": "83",
+      "number": "93",
       "channel": {
         "id": "fr.funradio",
         "displayName": "Fun Radio",
@@ -2951,7 +3042,7 @@
       }
     },
     {
-      "number": "84",
+      "number": "94",
       "channel": {
         "id": "fr.rtl",
         "displayName": "RTL",
@@ -2967,7 +3058,7 @@
       }
     },
     {
-      "number": "85",
+      "number": "95",
       "channel": {
         "id": "fr.rtl2",
         "displayName": "RTL 2",
@@ -2989,7 +3080,7 @@
       }
     },
     {
-      "number": "86",
+      "number": "96",
       "channel": {
         "id": "fr.sudradio",
         "displayName": "Sud Radio",

@@ -95,6 +95,29 @@
     {
       "number": "10",
       "ref": "int.daystar"
+    },
+    {
+      "number": "11",
+      "channel": {
+        "id": "us.voa",
+        "displayName": "VOA",
+        "originCountry": "US",
+        "languages": [
+          "en"
+        ],
+        "logoPath": "channels/us/voa.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.voanews.com/live/video",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://voa-ingest.akamaized.net/hls/live/2033866/tvmc01/playlist.m3u8"
+          }
+        ]
+      }
     }
   ]
 }

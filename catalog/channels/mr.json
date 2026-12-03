@@ -1,0 +1,29 @@
+{
+  "lineup": "mr",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "mr.sahara24",
+        "displayName": "Sahara 24",
+        "originCountry": "MR",
+        "languages": [
+          "ar",
+          "fr"
+        ],
+        "logoPath": "channels/mr/sahara24.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://saharamedias.net/sahara24-live/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://live.saharamedias.net:3317/live/shara24live.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

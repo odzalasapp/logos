@@ -1,0 +1,74 @@
+{
+  "lineup": "bj",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "bj.digitalchannel",
+        "displayName": "Digital Channel",
+        "originCountry": "BJ",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/bj/digitalchannel.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://digitalchannel.bj/on/live/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "bj.beninwebtv",
+        "displayName": "Bénin Web TV",
+        "originCountry": "BJ",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/bj/beninwebtv.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://beninwebtv.bj/regardez-benin-web-tv-en-direct/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://stream.beninwebtv.bj/1/live/stream.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "bj.daabaaru",
+        "displayName": "Daabaaru TV",
+        "originCountry": "BJ",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/bj/daabaaru.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://tv.daabaaru.bj",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tv.daabaaru.bj/hls/live.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

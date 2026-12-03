@@ -1963,6 +1963,50 @@
           }
         ]
       }
+    },
+    {
+      "number": "55",
+      "channel": {
+        "id": "int.emcitv",
+        "displayName": "EMCI TV",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/int/emcitv.png",
+        "genres": [
+          "LIFE_STYLE"
+        ],
+        "appLinkUrl": "https://www.dailymotion.com/emcitv",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "x8azdl4"
+          }
+        ]
+      }
+    },
+    {
+      "number": "56",
+      "channel": {
+        "id": "int.currenttime",
+        "displayName": "Current Time",
+        "languages": [
+          "ru"
+        ],
+        "logoPath": "channels/int/currenttime.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.currenttime.tv/live/video/92",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/playlist.m3u8"
+          }
+        ]
+      }
     }
   ]
 }

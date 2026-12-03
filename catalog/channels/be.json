@@ -243,6 +243,167 @@
           }
         ]
       }
+    },
+    {
+      "number": "14",
+      "channel": {
+        "id": "be.telemb",
+        "displayName": "Télé MB",
+        "originCountry": "BE",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/be/telemb.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.telemb.be/direct",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tvlocales-live.freecaster.com/telemb/95d2f6ca-817a-48c0-aba5-6323a621c2d6/95d2f6ca-817a-48c0-aba5-6323a621c2d6.isml/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "channel": {
+        "id": "be.tvcom",
+        "displayName": "TV Com",
+        "originCountry": "BE",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/be/tvcom.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.tvcom.be/direct",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tvlocales-live.freecaster.com/tvcom/95d2f656-ba85-4e13-affc-f1936be1a86d/95d2f656-ba85-4e13-affc-f1936be1a86d.isml/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "channel": {
+        "id": "be.vedia",
+        "displayName": "Vedia",
+        "originCountry": "BE",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/be/vedia.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.vedia.be/direct",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tvlocales-live.freecaster.com/vedia/95d2f480-b0b0-4027-9f4a-057183312305/95d2f480-b0b0-4027-9f4a-057183312305.isml/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "channel": {
+        "id": "be.telesambre",
+        "displayName": "Télésambre",
+        "originCountry": "BE",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/be/telesambre.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.telesambre.be/direct",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tvlocales-live.freecaster.com/telesambre/95d2f67d-8b5e-4edc-950b-e5da651d654f/95d2f67d-8b5e-4edc-950b-e5da651d654f.isml/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "18",
+      "channel": {
+        "id": "be.canalzoom",
+        "displayName": "Canal Zoom",
+        "originCountry": "BE",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/be/canalzoom.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.canalzoom.be/direct",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tvlocales-live.freecaster.com/canalzoom/95d2e3b0-71ef-4d4f-afeb-aea01b00ca2e/95d2e3b0-71ef-4d4f-afeb-aea01b00ca2e.isml/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "19",
+      "channel": {
+        "id": "be.bouke",
+        "displayName": "Boukè",
+        "originCountry": "BE",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/be/bouke.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.bouke.media/direct",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tvlocales-live.freecaster.com/bouke/95d2f70d-fffd-4fd3-ab04-3d5f65cb8c3b/95d2f70d-fffd-4fd3-ab04-3d5f65cb8c3b.isml/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "20",
+      "channel": {
+        "id": "be.antennecentre",
+        "displayName": "Antenne Centre",
+        "originCountry": "BE",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/be/antennecentre.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.antennecentre.tv/direct",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tvlocales-live.freecaster.com/actv/95d2f733-aa03-42be-aa2d-d51264623b24/95d2f733-aa03-42be-aa2d-d51264623b24.isml/master.m3u8"
+          }
+        ]
+      }
     }
   ]
 }

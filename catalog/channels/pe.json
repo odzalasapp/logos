@@ -1,0 +1,28 @@
+{
+  "lineup": "pe",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "pe.cultura24",
+        "displayName": "Cultura 24",
+        "originCountry": "PE",
+        "languages": [
+          "es"
+        ],
+        "logoPath": "channels/pe/cultura24.png",
+        "genres": [
+          "ARTS"
+        ],
+        "appLinkUrl": "https://www.cultura24.tv",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://www.opencaster.com/resources/hls_stream/cultura24.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "lineup": "lt",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "lt.lrtlituanica",
+        "displayName": "LRT Lituanica",
+        "originCountry": "LT",
+        "languages": [
+          "lt"
+        ],
+        "logoPath": "channels/lt/lrtlituanica.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.lrt.lt/mediateka/tiesiogiai/lrt-lituanica",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://stream-live.lrt.lt/lituanica/master.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

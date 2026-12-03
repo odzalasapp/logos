@@ -1,0 +1,27 @@
+{
+  "lineup": "gh",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "gh.tv3",
+        "displayName": "TV3 Ghana",
+        "originCountry": "GH",
+        "languages": [
+          "en"
+        ],
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://3news.com/live/tv3",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://cdn.adesaplus.com/TV3/index.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

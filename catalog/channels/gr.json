@@ -1,0 +1,28 @@
+{
+  "lineup": "gr",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "gr.ertnews",
+        "displayName": "ERT News",
+        "originCountry": "GR",
+        "languages": [
+          "el"
+        ],
+        "logoPath": "channels/gr/ertnews.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.ertnews.gr/live/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

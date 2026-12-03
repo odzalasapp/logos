@@ -1,0 +1,54 @@
+{
+  "lineup": "rw",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "rw.rtv",
+        "displayName": "Rwanda TV",
+        "originCountry": "RW",
+        "languages": [
+          "rw",
+          "en",
+          "fr"
+        ],
+        "logoPath": "channels/rw/rtv.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.rba.co.rw/tv",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://5c46fa289c89f.streamlock.net/rtv25/rtv/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "rw.kc2",
+        "displayName": "KC2",
+        "originCountry": "RW",
+        "languages": [
+          "rw",
+          "en"
+        ],
+        "logoPath": "channels/rw/kc2.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.rba.co.rw/kc2",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://5c46fa289c89f.streamlock.net/kc2/kc2/playlist.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

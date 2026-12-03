@@ -1,0 +1,75 @@
+{
+  "lineup": "lu",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "lu.rtl",
+        "displayName": "RTL Lëtzebuerg",
+        "originCountry": "LU",
+        "languages": [
+          "lb"
+        ],
+        "logoPath": "channels/lu/rtl.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.rtl.lu/tele",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://stream.rtl.lu/data/live/tele/channel1/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "lu.rtlzwee",
+        "displayName": "RTL Zwee",
+        "originCountry": "LU",
+        "languages": [
+          "lb"
+        ],
+        "logoPath": "channels/lu/rtlzwee.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.rtl.lu/tele",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://stream.rtl.lu/data/live/tele/channel2/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "lu.rtlgold",
+        "displayName": "RTL Gold",
+        "originCountry": "LU",
+        "languages": [
+          "lb",
+          "de"
+        ],
+        "logoPath": "channels/lu/rtlgold.png",
+        "genres": [
+          "MUSIC"
+        ],
+        "appLinkUrl": "https://www.rtl.lu",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

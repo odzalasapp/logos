@@ -1,0 +1,51 @@
+{
+  "lineup": "qa",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "qa.qatartv",
+        "displayName": "Qatar TV",
+        "originCountry": "QA",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/qa/qatartv.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.qtv.qa/live",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "qa.qatartv2",
+        "displayName": "Qatar TV 2",
+        "originCountry": "QA",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/qa/qatartv2.png",
+        "genres": [
+          "SPORTS"
+        ],
+        "appLinkUrl": "https://www.qtv.qa/live",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

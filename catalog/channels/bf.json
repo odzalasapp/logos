@@ -1,0 +1,28 @@
+{
+  "lineup": "bf",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "bf.bf1",
+        "displayName": "BF1",
+        "originCountry": "BF",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/bf/bf1.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.dailymotion.com/bf1tvofficiel",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "xa4kdv6"
+          }
+        ]
+      }
+    }
+  ]
+}

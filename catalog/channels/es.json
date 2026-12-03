@@ -22,6 +22,52 @@
           }
         ]
       }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "es.3catinfo",
+        "displayName": "3CatInfo",
+        "originCountry": "ES",
+        "languages": [
+          "ca"
+        ],
+        "logoPath": "channels/es/3catinfo.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.3cat.cat/3cat/directes/3catinfo-tv/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "es.tv3cat",
+        "displayName": "TV3CAT",
+        "originCountry": "ES",
+        "languages": [
+          "ca"
+        ],
+        "logoPath": "channels/es/tv3cat.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.3cat.cat/3cat/directes/tv3/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8"
+          }
+        ]
+      }
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "lineup": "th",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "th.thaipbs",
+        "displayName": "Thai PBS",
+        "originCountry": "TH",
+        "languages": [
+          "th"
+        ],
+        "logoPath": "channels/th/thaipbs.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.thaipbs.or.th/live",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://thaipbs-mcx0wm.cdn.byteark.com/vtt-live/playlist.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

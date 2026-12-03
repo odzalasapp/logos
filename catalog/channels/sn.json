@@ -177,6 +177,79 @@
           }
         ]
       }
+    },
+    {
+      "number": "9",
+      "channel": {
+        "id": "sn.a2itv",
+        "displayName": "A2i TV",
+        "originCountry": "SN",
+        "languages": [
+          "fr",
+          "wo"
+        ],
+        "logoPath": "channels/sn/a2itv.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.a2itv.com",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "channel": {
+        "id": "sn.a2imusic",
+        "displayName": "A2i Music",
+        "originCountry": "SN",
+        "languages": [
+          "fr",
+          "wo"
+        ],
+        "logoPath": "channels/sn/a2imusic.png",
+        "genres": [
+          "MUSIC"
+        ],
+        "appLinkUrl": "https://www.a2itv.com",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "channel": {
+        "id": "sn.a2ireligion",
+        "displayName": "A2i Religion",
+        "originCountry": "SN",
+        "languages": [
+          "fr",
+          "wo",
+          "ar"
+        ],
+        "logoPath": "channels/sn/a2ireligion.png",
+        "genres": [
+          "LIFE_STYLE"
+        ],
+        "appLinkUrl": "https://www.a2itv.com",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://stream.sen-gt.com/A2iReligion/myStream/playlist.m3u8"
+          }
+        ]
+      }
     }
   ]
 }

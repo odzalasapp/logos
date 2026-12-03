@@ -1,0 +1,50 @@
+{
+  "lineup": "ca",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "ca.savoirmedia",
+        "displayName": "Savoir média",
+        "originCountry": "CA",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/ca/savoirmedia.png",
+        "genres": [
+          "EDUCATION"
+        ],
+        "appLinkUrl": "https://savoir.media",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://hls.savoir.media/live/stream.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "ca.assnat",
+        "displayName": "Canal de l'Assemblée nationale",
+        "originCountry": "CA",
+        "languages": [
+          "fr"
+        ],
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.assnat.qc.ca/fr/video-audio/canal-assemblee/index.html",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://cdn3.wowza.com/5/bkFzbG5oWS9QSisz/diffusion/canal17/playlist.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

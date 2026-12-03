@@ -1,0 +1,28 @@
+{
+  "lineup": "br",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "br.tvcamara",
+        "displayName": "TV Câmara",
+        "originCountry": "BR",
+        "languages": [
+          "pt"
+        ],
+        "logoPath": "channels/br/tvcamara.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.camara.leg.br/tv",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

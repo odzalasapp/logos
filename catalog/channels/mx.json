@@ -1,0 +1,97 @@
+{
+  "lineup": "mx",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "mx.adnnoticias",
+        "displayName": "adn Noticias",
+        "originCountry": "MX",
+        "languages": [
+          "es"
+        ],
+        "logoPath": "channels/mx/adnnoticias.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.adn40.mx/tv-en-vivo/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "mx.imagentv",
+        "displayName": "Imagen TV",
+        "originCountry": "MX",
+        "languages": [
+          "es"
+        ],
+        "logoPath": "channels/mx/imagentv.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.imagentv.com/en-vivo",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "x96n7we"
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "mx.elfinanciero",
+        "displayName": "El Financiero TV",
+        "originCountry": "MX",
+        "languages": [
+          "es"
+        ],
+        "logoPath": "channels/mx/elfinanciero.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.elfinanciero.com.mx/tv/",
+        "streams": [
+          {
+            "providerId": "dailymotion",
+            "kind": "PROVIDER",
+            "internalProviderId": "x90qe0k"
+          }
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "channel": {
+        "id": "mx.canaldelcongreso",
+        "displayName": "Canal del Congreso",
+        "originCountry": "MX",
+        "languages": [
+          "es"
+        ],
+        "logoPath": "channels/mx/canaldelcongreso.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.canaldelcongreso.gob.mx/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

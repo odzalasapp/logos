@@ -54,23 +54,167 @@
     "order": 8
   },
   {
+    "id": "de",
+    "name": "Allemagne",
+    "countryCode": "DE",
+    "order": 9
+  },
+  {
+    "id": "br",
+    "name": "Brésil",
+    "countryCode": "BR",
+    "order": 10
+  },
+  {
+    "id": "bf",
+    "name": "Burkina Faso",
+    "countryCode": "BF",
+    "order": 11
+  },
+  {
+    "id": "bi",
+    "name": "Burundi",
+    "countryCode": "BI",
+    "order": 12
+  },
+  {
+    "id": "bj",
+    "name": "Bénin",
+    "countryCode": "BJ",
+    "order": 13
+  },
+  {
+    "id": "kh",
+    "name": "Cambodge",
+    "countryCode": "KH",
+    "order": 14
+  },
+  {
+    "id": "ca",
+    "name": "Canada",
+    "countryCode": "CA",
+    "order": 15
+  },
+  {
+    "id": "kr",
+    "name": "Corée du Sud",
+    "countryCode": "KR",
+    "order": 16
+  },
+  {
+    "id": "gh",
+    "name": "Ghana",
+    "countryCode": "GH",
+    "order": 17
+  },
+  {
+    "id": "gr",
+    "name": "Grèce",
+    "countryCode": "GR",
+    "order": 18
+  },
+  {
+    "id": "lb",
+    "name": "Liban",
+    "countryCode": "LB",
+    "order": 19
+  },
+  {
+    "id": "lt",
+    "name": "Lituanie",
+    "countryCode": "LT",
+    "order": 20
+  },
+  {
+    "id": "lu",
+    "name": "Luxembourg",
+    "countryCode": "LU",
+    "order": 21
+  },
+  {
+    "id": "mr",
+    "name": "Mauritanie",
+    "countryCode": "MR",
+    "order": 22
+  },
+  {
+    "id": "mx",
+    "name": "Mexique",
+    "countryCode": "MX",
+    "order": 23
+  },
+  {
+    "id": "mn",
+    "name": "Mongolie",
+    "countryCode": "MN",
+    "order": 24
+  },
+  {
+    "id": "ug",
+    "name": "Ouganda",
+    "countryCode": "UG",
+    "order": 25
+  },
+  {
+    "id": "pe",
+    "name": "Pérou",
+    "countryCode": "PE",
+    "order": 26
+  },
+  {
+    "id": "qa",
+    "name": "Qatar",
+    "countryCode": "QA",
+    "order": 27
+  },
+  {
+    "id": "cd",
+    "name": "RD Congo",
+    "countryCode": "CD",
+    "order": 28
+  },
+  {
+    "id": "rw",
+    "name": "Rwanda",
+    "countryCode": "RW",
+    "order": 29
+  },
+  {
+    "id": "th",
+    "name": "Thaïlande",
+    "countryCode": "TH",
+    "order": 30
+  },
+  {
+    "id": "tg",
+    "name": "Togo",
+    "countryCode": "TG",
+    "order": 31
+  },
+  {
+    "id": "ae",
+    "name": "Émirats arabes unis",
+    "countryCode": "AE",
+    "order": 32
+  },
+  {
     "id": "int",
     "name": "International",
     "countryCode": null,
-    "order": 9
+    "order": 33
   },
   {
     "id": "radio-fr",
     "name": "Radios France",
     "countryCode": "FR",
     "serviceType": "AUDIO",
-    "order": 10
+    "order": 34
   },
   {
     "id": "radio-int",
     "name": "Radios internationales",
     "countryCode": null,
     "serviceType": "AUDIO",
-    "order": 11
+    "order": 35
   }
 ]

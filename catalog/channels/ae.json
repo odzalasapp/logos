@@ -1,0 +1,28 @@
+{
+  "lineup": "ae",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "ae.cnbcarabia",
+        "displayName": "CNBC Arabia",
+        "originCountry": "AE",
+        "languages": [
+          "ar"
+        ],
+        "logoPath": "channels/ae/cnbcarabia.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.cnbcarabia.com/live",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://cnbc-live.akamaized.net/cnbc/master.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

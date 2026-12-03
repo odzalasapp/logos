@@ -1,0 +1,143 @@
+{
+  "lineup": "de",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "de.tagesschau24",
+        "displayName": "tagesschau24",
+        "originCountry": "DE",
+        "languages": [
+          "de"
+        ],
+        "logoPath": "channels/de/tagesschau24.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.tagesschau.de/multimedia/livestreams",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "de.dw",
+        "displayName": "DW Deutsch",
+        "originCountry": "DE",
+        "languages": [
+          "de"
+        ],
+        "logoPath": "channels/de/dw.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.dw.com/de/live-tv/s-100817",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "channel": {
+        "id": "de.ardalpha",
+        "displayName": "ARD alpha",
+        "originCountry": "DE",
+        "languages": [
+          "de"
+        ],
+        "logoPath": "channels/de/ardalpha.png",
+        "genres": [
+          "EDUCATION"
+        ],
+        "appLinkUrl": "https://www.ardmediathek.de/live",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "channel": {
+        "id": "de.hr",
+        "displayName": "hr-fernsehen",
+        "originCountry": "DE",
+        "languages": [
+          "de"
+        ],
+        "logoPath": "channels/de/hr.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.ardmediathek.de/live",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://hr-live.ard-mcdn.de/hr/live/hls/de/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "channel": {
+        "id": "de.br",
+        "displayName": "BR Fernsehen",
+        "originCountry": "DE",
+        "languages": [
+          "de"
+        ],
+        "logoPath": "channels/de/br.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.ardmediathek.de/live",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "channel": {
+        "id": "de.wdr",
+        "displayName": "WDR",
+        "originCountry": "DE",
+        "languages": [
+          "de"
+        ],
+        "logoPath": "channels/de/wdr.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.ardmediathek.de/live",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

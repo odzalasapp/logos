@@ -1,0 +1,29 @@
+{
+  "lineup": "cd",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "cd.evitv",
+        "displayName": "EVI TV",
+        "originCountry": "CD",
+        "languages": [
+          "fr",
+          "ln"
+        ],
+        "logoPath": "channels/cd/evitv.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://evi-tv.com",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://mistserver.evi-tv.com/hls/evi_tv_abr/index.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

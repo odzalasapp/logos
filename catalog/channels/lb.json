@@ -1,0 +1,53 @@
+{
+  "lineup": "lb",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "lb.teleliban",
+        "displayName": "Télé Liban",
+        "originCountry": "LB",
+        "languages": [
+          "ar",
+          "fr"
+        ],
+        "logoPath": "channels/lb/teleliban.png",
+        "genres": [
+          "ENTERTAINMENT"
+        ],
+        "appLinkUrl": "https://www.teleliban.com.lb/live",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "channel": {
+        "id": "lb.telelumiere",
+        "displayName": "Télé Lumière",
+        "originCountry": "LB",
+        "languages": [
+          "ar",
+          "fr"
+        ],
+        "logoPath": "channels/lb/telelumiere.png",
+        "genres": [
+          "LIFE_STYLE"
+        ],
+        "appLinkUrl": "https://www.noursat.tv/",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

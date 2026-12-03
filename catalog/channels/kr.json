@@ -1,0 +1,28 @@
+{
+  "lineup": "kr",
+  "entries": [
+    {
+      "number": "1",
+      "channel": {
+        "id": "kr.ktv",
+        "displayName": "KTV",
+        "originCountry": "KR",
+        "languages": [
+          "ko"
+        ],
+        "logoPath": "channels/kr/ktv.png",
+        "genres": [
+          "NEWS"
+        ],
+        "appLinkUrl": "https://www.ktv.go.kr/onair/tv",
+        "streams": [
+          {
+            "providerId": "direct",
+            "kind": "HLS",
+            "url": "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8"
+          }
+        ]
+      }
+    }
+  ]
+}

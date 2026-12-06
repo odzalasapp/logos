@@ -3094,6 +3094,81 @@
           }
         ]
       }
+    },
+    {
+      "number": "97",
+      "channel": {
+        "id": "fr.equidia",
+        "displayName": "Equidia",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/equidia.png",
+        "genres": [
+          "SPORTS"
+        ],
+        "appLinkUrl": "https://www.equidia.fr/direct",
+        "streams": [
+          {
+            "providerId": "equidia",
+            "kind": "PROVIDER",
+            "internalProviderId": "live2"
+          }
+        ],
+        "guides": [
+          {
+            "providerId": "xmltv",
+            "channelCode": "fr:C64.api.telerama.fr"
+          }
+        ]
+      }
+    },
+    {
+      "number": "98",
+      "channel": {
+        "id": "fr.equidia-racing-trot",
+        "displayName": "Equidia Racing Trot",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/equidiaracingtrot.png",
+        "genres": [
+          "SPORTS"
+        ],
+        "appLinkUrl": "https://www.equidia.fr/direct",
+        "streams": [
+          {
+            "providerId": "equidia",
+            "kind": "PROVIDER",
+            "internalProviderId": "racingtrot"
+          }
+        ]
+      }
+    },
+    {
+      "number": "99",
+      "channel": {
+        "id": "fr.equidia-racing-galop",
+        "displayName": "Equidia Racing Galop",
+        "originCountry": "FR",
+        "languages": [
+          "fr"
+        ],
+        "logoPath": "channels/fr/equidiaracinggalop.png",
+        "genres": [
+          "SPORTS"
+        ],
+        "appLinkUrl": "https://www.equidia.fr/direct",
+        "streams": [
+          {
+            "providerId": "equidia",
+            "kind": "PROVIDER",
+            "internalProviderId": "racinggalop"
+          }
+        ]
+      }
     }
   ]
 }

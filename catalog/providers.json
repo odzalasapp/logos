@@ -92,6 +92,16 @@
     ]
   },
   {
+    "id": "equidia",
+    "name": "Equidia",
+    "countryCodes": [
+      "FR"
+    ],
+    "capabilities": [
+      "LIVE"
+    ]
+  },
+  {
     "id": "arte",
     "name": "Arte",
     "countryCodes": [
